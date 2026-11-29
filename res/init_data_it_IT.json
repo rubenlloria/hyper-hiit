@@ -1,0 +1,493 @@
+{
+  "version": "0.8",
+  "description": "Pacchetto lingua italiano per hyper//hiit. Contiene i testi di moduli, direttive e ranghi.",
+  "type": "language",
+  "language": "it_IT",
+  "modules": [
+    {
+      "module_name": "Rest",
+      "display_name": "Riposo",
+      "description": "Periodo di recupero attivo o passivo.",
+      "instructions": "Prenditi il tempo necessario per riposare e respirare profondamente.",
+      "safety_info": "Non sederti di scatto; mantieni un leggero movimento."
+    },
+    {
+      "module_name": "Burpees",
+      "display_name": "Burpees",
+      "description": "Sequenza di plank, flessione e salto.",
+      "instructions": "In piedi, scendi in plank, esegui una flessione, riporta i piedi verso le mani e salta in modo esplosivo verso l'alto.",
+      "safety_info": "Mantieni il core saldo per evitare l'iperestensione lombare durante il salto."
+    },
+    {
+      "module_name": "Sit-ups",
+      "display_name": "Addominali",
+      "description": "Esercizio di flessione addominale.",
+      "instructions": "Sdraiato sulla schiena con le ginocchia piegate, solleva il busto verso le ginocchia.",
+      "safety_info": "Mantieni il core saldo; non tirare il collo."
+    },
+    {
+      "module_name": "Lunges",
+      "display_name": "Affondi",
+      "description": "Affondi alternati in avanti.",
+      "instructions": "Fai un passo avanti e abbassa i fianchi finché entrambe le ginocchia formano un angolo di 90 gradi.",
+      "safety_info": "Mantieni il ginocchio anteriore allineato con la caviglia; non lasciarlo superare la punta del piede."
+    },
+    {
+      "module_name": "Jumping Jacks",
+      "display_name": "Jumping Jacks",
+      "description": "Salto cardio esplosivo a corpo intero.",
+      "instructions": "Salta aprendo le gambe e alzando le braccia sopra la testa.",
+      "safety_info": "Atterra morbidamente sull'avampiede."
+    },
+    {
+      "module_name": "Squat Thrusts",
+      "display_name": "Squat thrusts",
+      "description": "Burpee senza flessione né salto.",
+      "instructions": "Scendi in plank e riporta rapidamente i piedi verso le mani.",
+      "safety_info": "Mantieni la schiena dritta nella posizione di plank."
+    },
+    {
+      "module_name": "Mountain Climbers",
+      "display_name": "Mountain climbers",
+      "description": "Stabilità dinamica del core e cardio.",
+      "instructions": "In plank, porta le ginocchia verso il petto con un movimento di corsa alternato.",
+      "safety_info": "Mantieni i fianchi in piano; non rimbalzare su e giù."
+    },
+    {
+      "module_name": "Lateral Skaters",
+      "display_name": "Pattinatori laterali",
+      "description": "Salti laterali esplosivi.",
+      "instructions": "Salta di lato, atterra su un piede e porta l'altro dietro.",
+      "safety_info": "Concentrati sull'equilibrio e su atterraggi controllati."
+    },
+    {
+      "module_name": "High Knees",
+      "display_name": "Ginocchia alte",
+      "description": "Corsa sul posto con sollevamento esagerato delle ginocchia.",
+      "instructions": "Porta le ginocchia il più in alto possibile mentre corri sul posto.",
+      "safety_info": "Resta sull'avampiede; muovi le braccia per darti slancio."
+    },
+    {
+      "module_name": "Diamond Push-ups",
+      "display_name": "Flessioni a diamante",
+      "description": "Flessione a mani vicine con prevalenza del tricipite.",
+      "instructions": "Forma un diamante con le mani sotto il petto e abbassa il corpo.",
+      "safety_info": "Mantieni i gomiti vicini alle costole."
+    },
+    {
+      "module_name": "Archer Squats",
+      "display_name": "Squat dell'arciere",
+      "description": "Squat monolaterale che carica una gamba.",
+      "instructions": "Scendi lateralmente mantenendo una gamba completamente tesa.",
+      "safety_info": "Appoggia il peso sul tallone della gamba che si piega."
+    },
+    {
+      "module_name": "V-Ups",
+      "display_name": "Addominali a V",
+      "description": "Piegamento esplosivo del core a V.",
+      "instructions": "Solleva contemporaneamente busto e gambe per toccare le punte dei piedi in aria.",
+      "safety_info": "Evita di tirare il collo; usa la forza addominale."
+    },
+    {
+      "module_name": "Pike Push-ups",
+      "display_name": "Flessioni pike",
+      "description": "Flessione con prevalenza delle spalle.",
+      "instructions": "In posizione a V (fianchi in alto), abbassa la testa verso le mani.",
+      "safety_info": "Guarda verso i piedi per mantenere l'allineamento del collo."
+    },
+    {
+      "module_name": "Step-ups",
+      "display_name": "Step-up",
+      "description": "Forza delle gambe su una superficie sopraelevata.",
+      "instructions": "Sali su una sedia o su una cassa e raddrizzati completamente.",
+      "safety_info": "Assicurati che la superficie sia stabile e sicura."
+    },
+    {
+      "module_name": "Glute Bridges",
+      "display_name": "Ponte per glutei",
+      "description": "Attivazione della catena posteriore.",
+      "instructions": "Sdraiato sulla schiena, solleva i fianchi verso il soffitto e contrai i glutei.",
+      "safety_info": "Non inarcare eccessivamente la zona lombare nella parte alta."
+    },
+    {
+      "module_name": "Lateral Shuffles",
+      "display_name": "Spostamenti laterali",
+      "description": "Movimento atletico da un lato all'altro.",
+      "instructions": "Resta basso con le ginocchia semiflesse e spostati lateralmente.",
+      "safety_info": "Non incrociare i piedi; mantieni il petto alto."
+    },
+    {
+      "module_name": "Butt Kicks",
+      "display_name": "Talloni ai glutei",
+      "description": "Movimento rapido dei talloni verso i glutei.",
+      "instructions": "Trotterella sul posto portando i talloni verso l'alto fino a toccare i glutei.",
+      "safety_info": "Mantieni una leggera inclinazione in avanti e atterraggi morbidi."
+    },
+    {
+      "module_name": "Cross Jacks",
+      "display_name": "Cross Jacks",
+      "description": "Variante del jumping jack con incrocio di braccia e gambe.",
+      "instructions": "Salta e incrocia alternativamente braccia e gambe davanti a te.",
+      "safety_info": "Mantieni movimenti fluidi e le spalle rilassate."
+    },
+    {
+      "module_name": "Seal Jacks",
+      "display_name": "Seal Jacks",
+      "description": "Jumping jack con battiti orizzontali delle braccia.",
+      "instructions": "Apri e chiudi le braccia in orizzontale mentre salti.",
+      "safety_info": "Concentrati sull'apertura del petto e sul ritiro delle scapole."
+    },
+    {
+      "module_name": "Shadow Boxing",
+      "display_name": "Shadow boxing",
+      "description": "Colpi dinamici e ritmici.",
+      "instructions": "Esegui jab e diretti con un gioco di gambe leggero.",
+      "safety_info": "Non bloccare completamente i gomiti quando colpisci."
+    },
+    {
+      "module_name": "Fast Feet",
+      "display_name": "Piedi veloci",
+      "description": "Cambio rapido di appoggi a basso impatto.",
+      "instructions": "Corri sul posto con passi molto corti e rapidi.",
+      "safety_info": "Mantieni i fianchi bassi e appoggiati sull'avampiede."
+    },
+    {
+      "module_name": "Hollow Rocks",
+      "display_name": "Hollow rocks",
+      "description": "Dondolio avanzato di stabilizzazione del core.",
+      "instructions": "Mantieni la posizione hollow e dondola avanti e indietro.",
+      "safety_info": "La zona lombare deve restare aderente al suolo."
+    },
+    {
+      "module_name": "Bulgarian Split Squats",
+      "display_name": "Squat bulgari",
+      "description": "Squat monolaterale con il piede posteriore sopraelevato.",
+      "instructions": "Appoggia il piede posteriore su una panca e fai lo squat sulla gamba anteriore.",
+      "safety_info": "Assicurati che il ginocchio anteriore non ceda verso l'interno."
+    },
+    {
+      "module_name": "Plank Jacks",
+      "display_name": "Plank Jacks",
+      "description": "Plank dinamico con salti delle gambe.",
+      "instructions": "In posizione di plank, salta aprendo e chiudendo i piedi.",
+      "safety_info": "Mantieni i fianchi all'altezza delle spalle; evita che cedano."
+    },
+    {
+      "module_name": "Decline Push-ups",
+      "display_name": "Flessioni declinate",
+      "description": "Flessione con piedi sollevati per la parte alta del petto.",
+      "instructions": "Con i piedi su una panca, esegui flessioni concentrandoti sulle spalle.",
+      "safety_info": "Mantieni il core saldo per evitare che la zona lombare si inarchi."
+    },
+    {
+      "module_name": "Sumo Squats",
+      "display_name": "Squat sumo",
+      "description": "Squat a gambe larghe per lavorare l'interno coscia.",
+      "instructions": "Piedi larghi e punte rivolte verso l'esterno; scendi in profondità con un piccolo rimbalzo in basso.",
+      "safety_info": "Mantieni le ginocchia allineate con le punte dei piedi."
+    },
+    {
+      "module_name": "Leg Raises",
+      "display_name": "Sollevamenti di gambe",
+      "description": "Sollevamento addominale inferiore.",
+      "instructions": "Sdraiato sulla schiena, solleva le gambe tese fino a 90 gradi.",
+      "safety_info": "Mantieni la zona lombare aderente al suolo per tutto l'esercizio."
+    },
+    {
+      "module_name": "Technical Push-ups",
+      "display_name": "Flessioni tecniche",
+      "description": "Flessioni controllate incentrate sulla tecnica.",
+      "instructions": "Esegui flessioni standard con tempo lento (3 s di discesa).",
+      "safety_info": "Dai priorità alla tecnica; fermati se peggiora."
+    },
+    {
+      "module_name": "Scissor Kicks",
+      "display_name": "Forbici",
+      "description": "Colpi di gamba orizzontali alternati.",
+      "instructions": "Sdraiato sulla schiena, incrocia le gambe alternando sopra e sotto.",
+      "safety_info": "Mantieni le gambe il più dritte possibile e il core attivo."
+    },
+    {
+      "module_name": "Deadbug",
+      "display_name": "Dead bug",
+      "description": "Esercizio di stabilità del flusso neurale.",
+      "instructions": "Sdraiato sulla schiena, abbassa alternativamente braccio e gamba opposti.",
+      "safety_info": "Il movimento lento e controllato è fondamentale per la sincronizzazione neurale."
+    },
+    {
+      "module_name": "Reverse Lunges",
+      "display_name": "Affondi indietro",
+      "description": "Variante di affondo all'indietro, più gentile con le ginocchia.",
+      "instructions": "Fai un passo indietro e abbassa i fianchi finché entrambe le ginocchia formano 90 gradi.",
+      "safety_info": "Mantieni il busto dritto; non lasciare che il ginocchio anteriore superi la punta del piede."
+    },
+    {
+      "module_name": "Bicycle Crunches",
+      "display_name": "Crunch a bicicletta",
+      "description": "Crunch rotatorio che lavora gli obliqui.",
+      "instructions": "Simula una pedalata portando il gomito verso il ginocchio opposto.",
+      "safety_info": "Non tirare il collo; guida il movimento dall'addome."
+    },
+    {
+      "module_name": "Air Squats",
+      "display_name": "Squat a corpo libero",
+      "description": "Squat standard a corpo libero.",
+      "instructions": "Abbassa i fianchi mantenendo la schiena dritta e torna in piedi.",
+      "safety_info": "I talloni devono restare sempre a contatto con il suolo."
+    },
+    {
+      "module_name": "Shoulder Taps",
+      "display_name": "Tocchi di spalla",
+      "description": "Posizione di plank con tocchi alternati sulla spalla opposta, per lavorare la stabilità anti-rotazione del core.",
+      "instructions": "Da plank alto con i piedi divaricati, solleva una mano e tocca la spalla opposta, riappoggiala e alterna, mantenendo i fianchi fermi.",
+      "safety_info": "Mantieni i fianchi in piano ed evita di oscillare; appoggia le ginocchia se i polsi o il core si affaticano."
+    },
+    {
+      "module_name": "Push-ups",
+      "display_name": "Flessioni",
+      "description": "Flessione standard con ampiezza di movimento completa.",
+      "instructions": "Abbassa il petto fino a terra mantenendo il corpo in linea retta.",
+      "safety_info": "Mantieni il core attivo per evitare l'iperestensione lombare."
+    },
+    {
+      "module_name": "Plank",
+      "display_name": "Plank",
+      "description": "Esercizio statico di stabilizzazione del core incentrato sull'anti-estensione e sull'allineamento della colonna.",
+      "instructions": "Mantieni una linea retta dalla testa ai talloni, appoggiato sugli avambracci e sulle punte dei piedi. Attiva glutei e core per tutta la tenuta.",
+      "safety_info": "Evita l'iperestensione lombare; non lasciare che i fianchi cedano. Mantieni il collo neutro guardando il pavimento."
+    },
+    {
+      "module_name": "Sukhasana",
+      "display_name": "Posizione facile",
+      "description": "(Sukhasana) Posizione seduta di respirazione tranquilla per aprire e chiudere una pratica.",
+      "instructions": "Siediti a gambe incrociate con la colonna dritta, le mani sulle ginocchia, e respira in modo lento e uniforme.",
+      "safety_info": "Siediti su una coperta piegata o su un cuscino se le anche sono tese."
+    },
+    {
+      "module_name": "Balasana",
+      "display_name": "Posizione del bambino",
+      "description": "(Balasana) Flessione riparatrice delle ginocchia per anche e zona lombare.",
+      "instructions": "Inginocchiati e siediti sui talloni, inclinando il busto in avanti con le braccia tese.",
+      "safety_info": "Allarga le ginocchia se senti pressione sull'addome o sulle ginocchia."
+    },
+    {
+      "module_name": "Marjaryasana-Bitilasana",
+      "display_name": "Gatto-Mucca",
+      "description": "(Marjaryasana-Bitilasana) Flusso lento di flessione ed estensione della colonna sincronizzato con il respiro.",
+      "instructions": "A quattro zampe, alterna inarcamento e arrotondamento della colonna al ritmo dell'inspirazione e dell'espirazione.",
+      "safety_info": "Muoviti lentamente; non forzare l'ampiezza del movimento del collo."
+    },
+    {
+      "module_name": "Bhujangasana",
+      "display_name": "Cobra",
+      "description": "(Bhujangasana) Estensione dolce della colonna per la zona lombare e il petto.",
+      "instructions": "Sdraiato a pancia in giù, spingi con le mani per sollevare il petto mantenendo i fianchi a terra.",
+      "safety_info": "Mantieni i gomiti leggermente flessi; non forzare il sollevamento se carica la zona lombare."
+    },
+    {
+      "module_name": "Adho Mukha Svanasana",
+      "display_name": "Cane a testa in giù",
+      "description": "(Adho Mukha Svanasana) Stretching a V rovesciata e apertura delle spalle.",
+      "instructions": "Dal plank, solleva i fianchi verso l'alto e indietro, spingendo i talloni verso terra e il petto verso le cosce.",
+      "safety_info": "Mantieni una leggera flessione delle ginocchia se i muscoli posteriori della coscia sono tesi; non bloccare i gomiti."
+    },
+    {
+      "module_name": "Uttanasana",
+      "display_name": "Flessione in piedi",
+      "description": "(Uttanasana) Rilascio dei muscoli posteriori della coscia e della colonna in piedi.",
+      "instructions": "Piegati in avanti dalle anche lasciando cadere testa e braccia verso terra.",
+      "safety_info": "Fletti generosamente le ginocchia se senti tensione ai muscoli posteriori della coscia o alla zona lombare."
+    },
+    {
+      "module_name": "Virabhadrasana II",
+      "display_name": "Guerriero II",
+      "description": "(Virabhadrasana II) Affondo mantenuto che sviluppa la resistenza delle gambe e l'apertura delle anche.",
+      "instructions": "Fletti il ginocchio anteriore a 90 gradi, distendi le braccia parallele al suolo e guarda oltre la mano anteriore. Mantieni metà dei respiri per lato.",
+      "safety_info": "Mantieni il ginocchio anteriore allineato con la caviglia; non lasciare che ceda verso l'interno."
+    },
+    {
+      "module_name": "Vrikshasana",
+      "display_name": "Posizione dell'albero",
+      "description": "(Vrikshasana) Posizione di equilibrio su una gamba.",
+      "instructions": "Radica un piede e posiziona la pianta dell'altro sull'interno del polpaccio o della coscia, con le mani al centro del petto. Mantieni metà dei respiri per lato.",
+      "safety_info": "Evita di appoggiare il piede direttamente sull'articolazione del ginocchio; usa un muro come appoggio se necessario."
+    },
+    {
+      "module_name": "Setu Bandhasana",
+      "display_name": "Posizione del ponte",
+      "description": "(Setu Bandhasana) Flessione all'indietro mantenuta che apre le anche, sdraiato sulla schiena.",
+      "instructions": "Sdraiato sulla schiena con le ginocchia piegate, spingi con i piedi per sollevare i fianchi e mantieni la posizione.",
+      "safety_info": "Mantieni le ginocchia allineate in avanti; evita che si aprano verso l'esterno."
+    },
+    {
+      "module_name": "Paschimottanasana",
+      "display_name": "Flessione da seduti",
+      "description": "(Paschimottanasana) Stretching da seduti dei muscoli posteriori della coscia e della zona lombare.",
+      "instructions": "Siediti con le gambe tese e piegati in avanti dalle anche, cercando di raggiungere i piedi.",
+      "safety_info": "Mantieni una leggera flessione delle ginocchia se la zona lombare si arrotonda troppo."
+    },
+    {
+      "module_name": "Surya Namaskar",
+      "display_name": "Saluto al sole",
+      "description": "(Surya Namaskar) Sequenza continua a corpo intero che unisce respiro e movimento.",
+      "instructions": "Scorri attraverso la flessione in avanti, il plank e i cani a testa in su e a testa in giù in un ciclo continuo.",
+      "safety_info": "Mantieni il movimento lento e controllato; evita di trattenere il respiro."
+    },
+    {
+      "module_name": "Qi Shi",
+      "display_name": "Qi Shi",
+      "description": "(Forma di apertura) Postura iniziale che radica il peso e il respiro prima della forma.",
+      "instructions": "In piedi con i piedi alla larghezza delle spalle, solleva e abbassa lentamente le braccia al ritmo del respiro.",
+      "safety_info": "Mantieni le ginocchia morbide e il peso centrato in ogni momento."
+    },
+    {
+      "module_name": "Yun Shou",
+      "display_name": "Yun Shou",
+      "description": "(Mani di nuvola) Movimento laterale lento e fluido di trazione delle braccia.",
+      "instructions": "Sposta il peso da un lato all'altro mentre le braccia tracciano lenti archi circolari di trazione davanti al corpo.",
+      "safety_info": "Mantieni il movimento pacato e continuo; ammorbidisci le ginocchia in ogni momento."
+    },
+    {
+      "module_name": "Ye Ma Fen Zong",
+      "display_name": "Ye Ma Fen Zong",
+      "description": "(Separare la criniera del cavallo selvaggio) Passo diagonale con cambio di peso che coordina braccia e gambe.",
+      "instructions": "Fai un passo in diagonale in avanti mentre un braccio sale verso l'alto e l'esterno e l'altro scende e si ritira all'indietro. Pratica entrambi i lati nel tempo indicato.",
+      "safety_info": "Mantieni passi controllati e il ginocchio anteriore allineato con la caviglia."
+    },
+    {
+      "module_name": "Lou Xi Ao Bu",
+      "display_name": "Lou Xi Ao Bu",
+      "description": "(Sfiorare il ginocchio e passo a torsione) Forma di passi che sfiora il ginocchio mentre ruota il busto.",
+      "instructions": "Fai un passo in avanti mentre una mano sfiora il ginocchio e l'altra spinge in avanti all'altezza del petto. Pratica entrambi i lati nel tempo indicato.",
+      "safety_info": "Mantieni morbido il ginocchio che avanza ed evita di spingerlo eccessivamente in avanti."
+    },
+    {
+      "module_name": "Shou Hui Pipa",
+      "display_name": "Shou Hui Pipa",
+      "description": "(Suonare il pipa) Cambio di peso mantenuto con le braccia raccolte come se reggessero uno strumento.",
+      "instructions": "Porta il peso sulla gamba posteriore, unisci le mani davanti al petto e mantieni la posizione.",
+      "safety_info": "Mantieni le spalle rilassate e lontane dalle orecchie."
+    },
+    {
+      "module_name": "Jin Ji Du Li",
+      "display_name": "Jin Ji Du Li",
+      "description": "(Il gallo d'oro sta su una zampa) Equilibrio su una gamba con sollevamento lento del ginocchio.",
+      "instructions": "Carica tutto il peso su una gamba e solleva lentamente il ginocchio opposto, mantenendolo con controllo. Pratica entrambi i lati nel tempo indicato.",
+      "safety_info": "Mantieni morbido il ginocchio d'appoggio; usa un muro come sostegno se l'equilibrio è limitato."
+    },
+    {
+      "module_name": "Dao Juan Gong",
+      "display_name": "Dao Juan Gong",
+      "description": "(Respingere la scimmia) Flusso lento di passi all'indietro che coordina tutto il corpo.",
+      "instructions": "Cammina all'indietro mentre una mano si ritira e l'altra spinge in avanti, alternando i lati in modo continuo. Pratica entrambi i lati nel tempo indicato.",
+      "safety_info": "Mantieni passi brevi e controllati; non affrettare il trasferimento del peso."
+    },
+    {
+      "module_name": "Bai He Liang Chi",
+      "display_name": "Bai He Liang Chi",
+      "description": "(La gru bianca spiega le ali) Flusso lento di rotazione del busto e sollevamento delle braccia per la stabilità del core.",
+      "instructions": "Porta il peso sulla gamba posteriore mentre sollevi un braccio sopra la testa e l'altro in basso, ruotando dolcemente dal core. Pratica entrambi i lati nel tempo indicato.",
+      "safety_info": "Muoviti lentamente e mantieni il core saldo durante tutta la rotazione."
+    },
+    {
+      "module_name": "Shi Zi Shou",
+      "display_name": "Shi Zi Shou",
+      "description": "(Mani incrociate, forma di chiusura) Forma di chiusura che raccoglie e radica l'energia alla fine della sequenza.",
+      "instructions": "Incrocia i polsi davanti al petto; poi apri lentamente le braccia e abbassale ai lati.",
+      "safety_info": "Mantieni il movimento lento e il respiro rilassato."
+    },
+    {
+      "module_name": "Supermans",
+      "display_name": "Superman",
+      "description": "Tenuta di estensione dorsale a pancia in giù per la catena posteriore.",
+      "instructions": "Sdraiato a pancia in giù, solleva contemporaneamente braccia e gambe, contrai la schiena per un secondo e scendi.",
+      "safety_info": "Mantieni il collo neutro; non iperestendere la zona lombare."
+    },
+    {
+      "module_name": "Single-Leg RDL",
+      "display_name": "Stacco a una gamba",
+      "description": "Cerniera dell'anca su una gamba a corpo libero.",
+      "instructions": "Piegati dall'anca su una gamba mentre l'altra si estende all'indietro, poi torna in piedi.",
+      "safety_info": "Mantieni la schiena dritta e il ginocchio d'appoggio leggermente flesso."
+    },
+    {
+      "module_name": "Jump Squats",
+      "display_name": "Squat con salto",
+      "description": "Salto da squat esplosivo per la potenza della parte inferiore del corpo.",
+      "instructions": "Scendi in squat fino al parallelo e salta il più in alto possibile, atterrando morbidamente per la ripetizione successiva.",
+      "safety_info": "Atterra sull'avampiede con le ginocchia flesse; fermati se la tecnica peggiora."
+    },
+    {
+      "module_name": "Savasana",
+      "display_name": "Savasana",
+      "description": "(Rilassamento finale) Posizione di riposo totale che chiude la pratica e lascia che il corpo integri il lavoro.",
+      "instructions": "Sdraiato sulla schiena con le gambe comode e le braccia lungo i fianchi, palmi verso l'alto, lascia che il respiro sia naturale.",
+      "safety_info": "Se hai fastidi lombari, metti un cuscino sotto le ginocchia; copriti se hai freddo."
+    },
+    {
+      "module_name": "Supta Matsyendrasana",
+      "display_name": "Torsione sdraiata",
+      "description": "(Supta Matsyendrasana) Torsione dolce da sdraiati che libera colonna e anche.",
+      "instructions": "Sdraiato sulla schiena, porta un ginocchio incrociato verso il lato opposto e apri l'altro braccio; mantieni metà dei respiri per lato.",
+      "safety_info": "Mantieni entrambe le spalle a terra; esci dalla torsione se avverti un pizzicore nella zona lombare."
+    },
+    {
+      "module_name": "Fang Song",
+      "display_name": "Fang Song",
+      "description": "(Esercizi di rilassamento) Mobilizzazione articolare dolce di collo, spalle, colonna, anche, ginocchia e caviglie per preparare la forma.",
+      "instructions": "In piedi con i piedi alla larghezza delle spalle, ruota lentamente ogni articolazione dal collo alle caviglie, respirando con calma.",
+      "safety_info": "Muoviti in un'ampiezza comoda; mantieni le ginocchia morbide e fermati davanti a qualsiasi dolore."
+    },
+    {
+      "module_name": "Zhan Zhuang",
+      "display_name": "Zhan Zhuang",
+      "description": "(Postura del palo) Meditazione in piedi che sviluppa radicamento, postura e calma prima della forma.",
+      "instructions": "In piedi con i piedi alla larghezza delle spalle, le ginocchia leggermente flesse e le braccia arrotondate come se abbracciassi una grande palla davanti al petto, e respira lentamente.",
+      "safety_info": "Mantieni le ginocchia morbide e le spalle rilassate; accorcia la tenuta se le cosce tremano o fanno male."
+    }
+  ],
+  "directives": [
+    {
+      "directive_name": "FAT_BURNING",
+      "directive_description": "Protocollo di accelerazione metabolica"
+    },
+    {
+      "directive_name": "CARDIO_ENHANCEMENT",
+      "directive_description": "Sistema di ottimizzazione cardiovascolare"
+    },
+    {
+      "directive_name": "STRENGTH_MATRIX",
+      "directive_description": "Sequenza di potenziamento muscolare"
+    },
+    {
+      "directive_name": "ENDURANCE_GRID",
+      "directive_description": "Quadro di ampliamento della resistenza"
+    },
+    {
+      "directive_name": "NEURAL_FLOW",
+      "directive_description": "Sincronizzazione neurosinaptica"
+    },
+    {
+      "directive_name": "EQUINOX",
+      "directive_description": "Sequenza di equilibrio e sincronizzazione a flusso lento"
+    },
+    {
+      "directive_name": "APEX",
+      "directive_description": "Protocollo di picco anaerobico supremo"
+    }
+  ],
+  "ranks": [
+    {
+      "rank_level": 1,
+      "rank_name": "PRINCIPIANTE"
+    },
+    {
+      "rank_level": 2,
+      "rank_name": "AVANZATO"
+    },
+    {
+      "rank_level": 3,
+      "rank_name": "ROOT"
+    }
+  ]
+}

@@ -1,0 +1,493 @@
+{
+  "version": "0.8",
+  "description": "hyper//hiit deutsches sprachpaket. enthält die texte von modulen, direktiven und rängen",
+  "type": "language",
+  "language": "de_DE",
+  "modules": [
+    {
+      "module_name": "Rest",
+      "display_name": "Pause",
+      "description": "Aktive oder passive Erholungsphase.",
+      "instructions": "Nimm dir Zeit, dich auszuruhen und tief zu atmen.",
+      "safety_info": "Setze dich nicht abrupt hin; bleibe leicht in Bewegung."
+    },
+    {
+      "module_name": "Burpees",
+      "display_name": "Burpees",
+      "description": "Abfolge aus Plank, Liegestütz und Sprung.",
+      "instructions": "Gehe aus dem Stand in den Plank, mache einen Liegestütz, springe mit den Füßen zu den Händen und schnelle explosiv nach oben.",
+      "safety_info": "Halte die Körpermitte angespannt, um ein Hohlkreuz beim Sprung zu vermeiden."
+    },
+    {
+      "module_name": "Sit-ups",
+      "display_name": "Sit-ups",
+      "description": "Übung für die Bauchmuskulatur.",
+      "instructions": "Lege dich auf den Rücken, Knie angewinkelt, und hebe den Oberkörper in Richtung der Knie.",
+      "safety_info": "Halte die Körpermitte angespannt; ziehe nicht am Nacken."
+    },
+    {
+      "module_name": "Lunges",
+      "display_name": "Ausfallschritte",
+      "description": "Abwechselnde Ausfallschritte nach vorn.",
+      "instructions": "Mache einen Schritt nach vorn und senke die Hüfte, bis beide Knie im 90-Grad-Winkel gebeugt sind.",
+      "safety_info": "Halte das vordere Knie über dem Knöchel; es darf nicht über die Zehen hinausgehen."
+    },
+    {
+      "module_name": "Jumping Jacks",
+      "display_name": "Hampelmänner",
+      "description": "Explosiver Ganzkörper-Cardiosprung.",
+      "instructions": "Springe und spreize dabei die Beine, während du die Arme über den Kopf hebst.",
+      "safety_info": "Lande weich auf den Fußballen."
+    },
+    {
+      "module_name": "Squat Thrusts",
+      "display_name": "Kniebeuge-Streckstütz",
+      "description": "Burpee ohne Liegestütz und ohne Sprung.",
+      "instructions": "Gehe in den Plank und springe mit den Füßen schnell wieder zu den Händen.",
+      "safety_info": "Halte in der Plank-Position den Rücken gerade."
+    },
+    {
+      "module_name": "Mountain Climbers",
+      "display_name": "Bergsteiger",
+      "description": "Dynamische Rumpfstabilität und Cardio.",
+      "instructions": "Ziehe im Plank die Knie abwechselnd in einer Laufbewegung zur Brust.",
+      "safety_info": "Halte die Hüfte auf gleicher Höhe; wippe nicht auf und ab."
+    },
+    {
+      "module_name": "Lateral Skaters",
+      "display_name": "Seitliche Skater",
+      "description": "Explosive seitliche Sprünge.",
+      "instructions": "Springe zur Seite, lande auf einem Fuß und schwinge den anderen hinter dich.",
+      "safety_info": "Achte auf Gleichgewicht und kontrollierte Landungen."
+    },
+    {
+      "module_name": "High Knees",
+      "display_name": "Kniehebelauf",
+      "description": "Laufen auf der Stelle mit übertrieben hohem Kniehub.",
+      "instructions": "Ziehe die Knie beim Laufen auf der Stelle so hoch wie möglich.",
+      "safety_info": "Bleibe auf den Fußballen; schwinge die Arme mit, um Schwung zu holen."
+    },
+    {
+      "module_name": "Diamond Push-ups",
+      "display_name": "Diamant-Liegestütze",
+      "description": "Liegestütz mit enger Handstellung und Fokus auf den Trizeps.",
+      "instructions": "Forme mit den Händen unter der Brust eine Raute und senke den Körper ab.",
+      "safety_info": "Halte die Ellbogen nah an den Rippen."
+    },
+    {
+      "module_name": "Archer Squats",
+      "display_name": "Bogenschützen-Kniebeugen",
+      "description": "Einseitige Kniebeuge, die ein Bein belastet.",
+      "instructions": "Senke dich seitlich ab und halte dabei ein Bein vollständig gestreckt.",
+      "safety_info": "Verlagere das Gewicht auf die Ferse des gebeugten Beins."
+    },
+    {
+      "module_name": "V-Ups",
+      "display_name": "Klappmesser",
+      "description": "Explosives Zusammenklappen der Körpermitte in V-Form.",
+      "instructions": "Hebe Oberkörper und Beine gleichzeitig an, um in der Luft die Zehen zu berühren.",
+      "safety_info": "Ziehe nicht am Nacken; arbeite mit der Kraft der Bauchmuskeln."
+    },
+    {
+      "module_name": "Pike Push-ups",
+      "display_name": "Pike-Liegestütze",
+      "description": "Liegestütz mit Schwerpunkt auf den Schultern.",
+      "instructions": "Gehe in die V-Position (Hüfte oben) und senke den Kopf zu den Händen.",
+      "safety_info": "Schaue zu den Füßen, um den Nacken in Verlängerung zu halten."
+    },
+    {
+      "module_name": "Step-ups",
+      "display_name": "Step-ups",
+      "description": "Beinkraft auf einer erhöhten Fläche.",
+      "instructions": "Steige auf einen Stuhl oder Kasten und stelle dich ganz aufrecht hin.",
+      "safety_info": "Achte darauf, dass die Fläche stabil und sicher ist."
+    },
+    {
+      "module_name": "Glute Bridges",
+      "display_name": "Beckenheben",
+      "description": "Aktivierung der hinteren Muskelkette.",
+      "instructions": "Lege dich auf den Rücken, hebe die Hüfte zur Decke und spanne das Gesäß an.",
+      "safety_info": "Überstrecke den unteren Rücken oben nicht zu stark."
+    },
+    {
+      "module_name": "Lateral Shuffles",
+      "display_name": "Seitwärts-Shuffles",
+      "description": "Seitliche, athletische Schrittbewegung.",
+      "instructions": "Bleibe tief in einer halben Kniebeuge und bewege dich seitlich.",
+      "safety_info": "Kreuze die Füße nicht; halte die Brust aufrecht."
+    },
+    {
+      "module_name": "Butt Kicks",
+      "display_name": "Anfersen",
+      "description": "Schnelle Bewegung der Fersen zum Gesäß.",
+      "instructions": "Jogge auf der Stelle und ziehe die Fersen nach oben bis zum Gesäß.",
+      "safety_info": "Halte eine leichte Vorneigung und lande weich."
+    },
+    {
+      "module_name": "Cross Jacks",
+      "display_name": "Cross Jacks",
+      "description": "Hampelmann-Variante mit gekreuzten Armen und Beinen.",
+      "instructions": "Springe und kreuze Arme und Beine abwechselnd vor dem Körper.",
+      "safety_info": "Halte die Bewegungen flüssig und die Schultern entspannt."
+    },
+    {
+      "module_name": "Seal Jacks",
+      "display_name": "Seal Jacks",
+      "description": "Hampelmann mit waagerechtem Armklatschen.",
+      "instructions": "Öffne und schließe die Arme waagerecht, während du springst.",
+      "safety_info": "Konzentriere dich darauf, die Brust zu öffnen und die Schulterblätter zusammenzuziehen."
+    },
+    {
+      "module_name": "Shadow Boxing",
+      "display_name": "Schattenboxen",
+      "description": "Dynamisches, rhythmisches Schlagen.",
+      "instructions": "Führe Jabs und Geraden mit leichter Beinarbeit aus.",
+      "safety_info": "Strecke die Ellbogen bei den Schlägen nicht vollständig durch."
+    },
+    {
+      "module_name": "Fast Feet",
+      "display_name": "Schnelle Füße",
+      "description": "Schneller Fußwechsel mit geringer Belastung.",
+      "instructions": "Laufe auf der Stelle mit sehr kurzen, schnellen Schritten.",
+      "safety_info": "Halte die Hüfte tief und bleibe auf den Fußballen."
+    },
+    {
+      "module_name": "Hollow Rocks",
+      "display_name": "Hollow Rocks",
+      "description": "Fortgeschrittenes Schaukeln zur Stabilisierung der Körpermitte.",
+      "instructions": "Halte die Hollow-Position und schaukele vor und zurück.",
+      "safety_info": "Der untere Rücken muss immer auf dem Boden bleiben."
+    },
+    {
+      "module_name": "Bulgarian Split Squats",
+      "display_name": "Bulgarische Kniebeugen",
+      "description": "Einseitige Kniebeuge mit erhöhtem hinterem Fuß.",
+      "instructions": "Stelle den hinteren Fuß auf eine Bank und gehe auf dem vorderen Bein in die Kniebeuge.",
+      "safety_info": "Achte darauf, dass das vordere Knie nicht nach innen einknickt."
+    },
+    {
+      "module_name": "Plank Jacks",
+      "display_name": "Plank Jacks",
+      "description": "Dynamischer Plank mit springenden Beinen.",
+      "instructions": "Springe im Plank mit den Füßen auseinander und wieder zusammen.",
+      "safety_info": "Halte die Hüfte auf Schulterhöhe; lass sie nicht durchhängen."
+    },
+    {
+      "module_name": "Decline Push-ups",
+      "display_name": "Dekline-Liegestütze",
+      "description": "Liegestütz mit erhöhten Füßen für die obere Brust.",
+      "instructions": "Stelle die Füße auf eine Bank und mache Liegestütze mit Fokus auf den Schultern.",
+      "safety_info": "Halte die Körpermitte angespannt, damit der untere Rücken nicht durchhängt."
+    },
+    {
+      "module_name": "Sumo Squats",
+      "display_name": "Sumo-Kniebeugen",
+      "description": "Kniebeuge mit weitem Stand für die Oberschenkelinnenseite.",
+      "instructions": "Stelle die Füße weit auseinander, Zehen nach außen, und gehe tief in die Kniebeuge mit einem kleinen Nachfedern unten.",
+      "safety_info": "Halte die Knie in Richtung der Zehen."
+    },
+    {
+      "module_name": "Leg Raises",
+      "display_name": "Beinheben",
+      "description": "Heben der Beine für den unteren Bauch.",
+      "instructions": "Hebe im Liegen auf dem Rücken die gestreckten Beine bis auf 90 Grad an.",
+      "safety_info": "Drücke den unteren Rücken die ganze Zeit in den Boden."
+    },
+    {
+      "module_name": "Technical Push-ups",
+      "display_name": "Technische Liegestütze",
+      "description": "Kontrollierte Liegestütze mit Fokus auf die Technik.",
+      "instructions": "Mache normale Liegestütze im langsamen Tempo (3 s nach unten).",
+      "safety_info": "Technik geht vor; höre auf, wenn sie zusammenbricht."
+    },
+    {
+      "module_name": "Scissor Kicks",
+      "display_name": "Scherenkicks",
+      "description": "Waagerechtes, abwechselndes Beinkreuzen.",
+      "instructions": "Kreuze im Liegen auf dem Rücken die Beine abwechselnd über- und untereinander.",
+      "safety_info": "Halte die Beine so gerade wie möglich und die Körpermitte aktiv."
+    },
+    {
+      "module_name": "Deadbug",
+      "display_name": "Dead Bug",
+      "description": "Stabilitätsübung für den neuronalen Fluss.",
+      "instructions": "Senke im Liegen auf dem Rücken abwechselnd gegenüberliegenden Arm und Bein ab.",
+      "safety_info": "Eine langsame, kontrollierte Bewegung ist der Schlüssel zur neuronalen Synchronisation."
+    },
+    {
+      "module_name": "Reverse Lunges",
+      "display_name": "Rückwärts-Ausfallschritte",
+      "description": "Ausfallschritt nach hinten, schonender für die Knie.",
+      "instructions": "Mache einen Schritt nach hinten und senke die Hüfte, bis beide Knie 90 Grad erreichen.",
+      "safety_info": "Halte den Oberkörper aufrecht; das vordere Knie darf nicht über die Zehen hinausgehen."
+    },
+    {
+      "module_name": "Bicycle Crunches",
+      "display_name": "Fahrrad-Crunches",
+      "description": "Rotations-Crunch für die schrägen Bauchmuskeln.",
+      "instructions": "Simuliere eine Pedalbewegung und führe dabei den Ellbogen zum gegenüberliegenden Knie.",
+      "safety_info": "Ziehe nicht am Nacken; führe die Bewegung aus dem Bauch heraus."
+    },
+    {
+      "module_name": "Air Squats",
+      "display_name": "Kniebeugen",
+      "description": "Normale Kniebeuge mit dem eigenen Körpergewicht.",
+      "instructions": "Senke die Hüfte bei geradem Rücken ab und stehe dann wieder auf.",
+      "safety_info": "Die Fersen müssen die ganze Zeit den Boden berühren."
+    },
+    {
+      "module_name": "Shoulder Taps",
+      "display_name": "Schulter-Taps",
+      "description": "Plank-Position mit abwechselndem Antippen der gegenüberliegenden Schulter, für die Anti-Rotations-Stabilität der Körpermitte.",
+      "instructions": "Hebe aus dem hohen Plank mit weit gestellten Füßen eine Hand, tippe die gegenüberliegende Schulter an, setze sie wieder ab und wechsle, ohne die Hüfte zu bewegen.",
+      "safety_info": "Halte die Hüfte waagerecht und vermeide Schaukeln; gehe auf die Knie, wenn Handgelenke oder Körpermitte ermüden."
+    },
+    {
+      "module_name": "Push-ups",
+      "display_name": "Liegestütze",
+      "description": "Normaler Liegestütz mit vollem Bewegungsumfang.",
+      "instructions": "Senke die Brust bis zum Boden ab und halte den Körper in einer geraden Linie.",
+      "safety_info": "Halte die Körpermitte aktiv, um ein Hohlkreuz zu vermeiden."
+    },
+    {
+      "module_name": "Plank",
+      "display_name": "Unterarmstütz",
+      "description": "Statische Stabilisationsübung für die Körpermitte mit Fokus auf Anti-Extension und Ausrichtung der Wirbelsäule.",
+      "instructions": "Halte eine gerade Linie von Kopf bis Ferse, abgestützt auf Unterarmen und Zehenspitzen. Spanne Gesäß und Körpermitte während des gesamten Haltens an.",
+      "safety_info": "Vermeide ein Hohlkreuz; lass die Hüfte nicht durchhängen. Halte den Nacken neutral und blicke zum Boden."
+    },
+    {
+      "module_name": "Sukhasana",
+      "display_name": "Leichter Sitz",
+      "description": "(Sukhasana) Ruhige sitzende Atemhaltung, um eine Praxis zu beginnen und zu beenden.",
+      "instructions": "Setze dich im Schneidersitz mit aufrechter Wirbelsäule hin, lege die Hände auf die Knie und atme langsam und gleichmäßig.",
+      "safety_info": "Setze dich auf eine gefaltete Decke oder ein Kissen, wenn die Hüften steif sind."
+    },
+    {
+      "module_name": "Balasana",
+      "display_name": "Kindhaltung",
+      "description": "(Balasana) Entspannende kniende Vorbeuge für Hüften und unteren Rücken.",
+      "instructions": "Knie dich hin, setze dich auf die Fersen zurück und beuge den Oberkörper mit ausgestreckten Armen nach vorn.",
+      "safety_info": "Stelle die Knie weiter auseinander, wenn du Druck auf den Bauch oder die Knie spürst."
+    },
+    {
+      "module_name": "Marjaryasana-Bitilasana",
+      "display_name": "Katze-Kuh",
+      "description": "(Marjaryasana-Bitilasana) Langsamer Wechsel aus Beugung und Streckung der Wirbelsäule im Atemrhythmus.",
+      "instructions": "Wechsle im Vierfüßlerstand zwischen Rundrücken und Hohlkreuz im Rhythmus von Ein- und Ausatmung.",
+      "safety_info": "Bewege dich langsam; erzwinge den Bewegungsumfang im Nacken nicht."
+    },
+    {
+      "module_name": "Bhujangasana",
+      "display_name": "Kobra",
+      "description": "(Bhujangasana) Sanfte Streckung der Wirbelsäule für unteren Rücken und Brust.",
+      "instructions": "Drücke dich in Bauchlage mit den Händen hoch und hebe die Brust, während die Hüfte am Boden bleibt.",
+      "safety_info": "Halte die Ellbogen leicht gebeugt; erzwinge das Aufrichten nicht, wenn der untere Rücken belastet wird."
+    },
+    {
+      "module_name": "Adho Mukha Svanasana",
+      "display_name": "Herabschauender Hund",
+      "description": "(Adho Mukha Svanasana) Dehnung in umgekehrter V-Form, die die Schultern öffnet.",
+      "instructions": "Hebe aus dem Plank die Hüfte nach oben und hinten, drücke die Fersen zum Boden und die Brust zu den Oberschenkeln.",
+      "safety_info": "Beuge die Knie leicht, wenn die Oberschenkelrückseiten verspannt sind; überstrecke die Ellbogen nicht."
+    },
+    {
+      "module_name": "Uttanasana",
+      "display_name": "Stehende Vorbeuge",
+      "description": "(Uttanasana) Stehendes Lösen von Oberschenkelrückseite und Wirbelsäule.",
+      "instructions": "Beuge dich aus der Hüfte nach vorn und lass Kopf und Arme zum Boden hängen.",
+      "safety_info": "Beuge die Knie großzügig, wenn du Spannung in den Oberschenkelrückseiten oder im unteren Rücken spürst."
+    },
+    {
+      "module_name": "Virabhadrasana II",
+      "display_name": "Krieger II",
+      "description": "(Virabhadrasana II) Gehaltener Ausfallschritt, der Beinausdauer und Hüftöffnung aufbaut.",
+      "instructions": "Beuge das vordere Knie auf 90 Grad, strecke die Arme parallel zum Boden aus und blicke über die vordere Hand. Halte die Hälfte der Atemzüge auf jeder Seite.",
+      "safety_info": "Halte das vordere Knie über dem Knöchel; lass es nicht nach innen einknicken."
+    },
+    {
+      "module_name": "Vrikshasana",
+      "display_name": "Baum",
+      "description": "(Vrikshasana) Gleichgewichtshaltung auf einem Bein.",
+      "instructions": "Stehe fest auf einem Fuß und setze die Sohle des anderen an die Innenseite von Wade oder Oberschenkel, die Hände vor dem Herzen. Halte die Hälfte der Atemzüge auf jeder Seite.",
+      "safety_info": "Setze den Fuß nicht direkt auf das Kniegelenk; nutze bei Bedarf eine Wand als Stütze."
+    },
+    {
+      "module_name": "Setu Bandhasana",
+      "display_name": "Brücke",
+      "description": "(Setu Bandhasana) Gehaltene Rückbeuge in Rückenlage, die die Hüften öffnet.",
+      "instructions": "Drücke dich in Rückenlage mit angewinkelten Knien durch die Füße hoch, hebe die Hüfte an und halte die Position.",
+      "safety_info": "Halte die Knie gerade nach vorn; lass sie nicht nach außen kippen."
+    },
+    {
+      "module_name": "Paschimottanasana",
+      "display_name": "Sitzende Vorbeuge",
+      "description": "(Paschimottanasana) Sitzende Dehnung von Oberschenkelrückseite und unterem Rücken.",
+      "instructions": "Setze dich mit gestreckten Beinen hin und beuge dich aus der Hüfte nach vorn, den Füßen entgegen.",
+      "safety_info": "Beuge die Knie leicht, wenn der untere Rücken zu stark rund wird."
+    },
+    {
+      "module_name": "Surya Namaskar",
+      "display_name": "Sonnengruß",
+      "description": "(Surya Namaskar) Fließende Ganzkörperfolge, die Atem und Bewegung verbindet.",
+      "instructions": "Fließe in einem durchgehenden Zyklus durch Vorbeuge, Plank sowie herauf- und herabschauenden Hund.",
+      "safety_info": "Bewege dich langsam und kontrolliert; halte den Atem nicht an."
+    },
+    {
+      "module_name": "Qi Shi",
+      "display_name": "Qi Shi",
+      "description": "(Eröffnungsform) Eröffnende Haltung, die Gewicht und Atem vor der Form sammelt.",
+      "instructions": "Stehe mit schulterbreit geöffneten Füßen und hebe und senke die Arme langsam im Rhythmus des Atems.",
+      "safety_info": "Halte die Knie weich und das Gewicht jederzeit zentriert."
+    },
+    {
+      "module_name": "Yun Shou",
+      "display_name": "Yun Shou",
+      "description": "(Wolkenhände) Langsame, fließende seitliche Zugbewegung der Arme.",
+      "instructions": "Verlagere das Gewicht von einer Seite zur anderen, während die Arme vor dem Körper langsame, kreisförmige Zugbögen beschreiben.",
+      "safety_info": "Halte die Bewegung ruhig und fließend; halte die Knie die ganze Zeit weich."
+    },
+    {
+      "module_name": "Ye Ma Fen Zong",
+      "display_name": "Ye Ma Fen Zong",
+      "description": "(Die Mähne des Wildpferds teilen) Diagonaler Schritt mit Gewichtsverlagerung, der Arme und Beine koordiniert.",
+      "instructions": "Mache einen Schritt schräg nach vorn, während ein Arm nach oben und außen streicht und der andere nach unten und hinten zieht. Übe beide Seiten innerhalb der vorgegebenen Zeit.",
+      "safety_info": "Halte die Schritte kontrolliert und das vordere Knie über dem Knöchel."
+    },
+    {
+      "module_name": "Lou Xi Ao Bu",
+      "display_name": "Lou Xi Ao Bu",
+      "description": "(Knie streifen und Schritt mit Drehung) Schrittform, die am Knie vorbeistreicht, während der Oberkörper rotiert.",
+      "instructions": "Mache einen Schritt nach vorn, während eine Hand am Knie vorbeistreicht und die andere in Brusthöhe nach vorn drückt. Übe beide Seiten innerhalb der vorgegebenen Zeit.",
+      "safety_info": "Halte das Schrittknie weich und mache den Schritt nicht zu weit."
+    },
+    {
+      "module_name": "Shou Hui Pipa",
+      "display_name": "Shou Hui Pipa",
+      "description": "(Die Gitarre spielen) Gehaltene Gewichtsverlagerung mit eingezogenen Armen, als würdest du ein Instrument halten.",
+      "instructions": "Verlagere das Gewicht auf das hintere Bein, führe die Hände vor der Brust zusammen und halte die Position.",
+      "safety_info": "Halte die Schultern entspannt und weg von den Ohren."
+    },
+    {
+      "module_name": "Jin Ji Du Li",
+      "display_name": "Jin Ji Du Li",
+      "description": "(Der goldene Hahn steht auf einem Bein) Einbeiniger Stand mit langsamem Kniehub.",
+      "instructions": "Verlagere das Gewicht vollständig auf ein Bein und hebe langsam das gegenüberliegende Knie, kontrolliert gehalten. Übe beide Seiten innerhalb der vorgegebenen Zeit.",
+      "safety_info": "Halte das Standknie weich; nutze eine Wand als Stütze, wenn das Gleichgewicht eingeschränkt ist."
+    },
+    {
+      "module_name": "Dao Juan Gong",
+      "display_name": "Dao Juan Gong",
+      "description": "(Den Affen zurückweisen) Langsamer Rückwärtsschritt-Fluss, der den ganzen Körper koordiniert.",
+      "instructions": "Gehe rückwärts, während eine Hand zurückzieht und die andere nach vorn drückt, mit ständig wechselnden Seiten. Übe beide Seiten innerhalb der vorgegebenen Zeit.",
+      "safety_info": "Halte die Schritte klein und kontrolliert; überstürze die Gewichtsverlagerung nicht."
+    },
+    {
+      "module_name": "Bai He Liang Chi",
+      "display_name": "Bai He Liang Chi",
+      "description": "(Der weiße Kranich breitet die Flügel aus) Langsame Rumpfdrehung mit Armheben für die Stabilität der Körpermitte.",
+      "instructions": "Verlagere das Gewicht auf das hintere Bein, hebe einen Arm über den Kopf und den anderen tief und drehe dich sanft aus der Körpermitte. Übe beide Seiten innerhalb der vorgegebenen Zeit.",
+      "safety_info": "Bewege dich langsam und halte die Körpermitte während der gesamten Drehung fest."
+    },
+    {
+      "module_name": "Shi Zi Shou",
+      "display_name": "Shi Zi Shou",
+      "description": "(Gekreuzte Hände, Abschlussform) Abschlussform, die die Energie am Ende der Sequenz sammelt und beruhigt.",
+      "instructions": "Kreuze die Handgelenke vor der Brust, öffne dann langsam die Arme und senke sie zu den Seiten.",
+      "safety_info": "Halte die Bewegung langsam und den Atem entspannt."
+    },
+    {
+      "module_name": "Supermans",
+      "display_name": "Superman",
+      "description": "Gehaltene Rückenstreckung in Bauchlage für die hintere Muskelkette.",
+      "instructions": "Hebe in Bauchlage Arme und Beine gemeinsam an, spanne den Rücken für eine Sekunde an und senke wieder ab.",
+      "safety_info": "Halte den Nacken neutral; überstrecke den unteren Rücken nicht."
+    },
+    {
+      "module_name": "Single-Leg RDL",
+      "display_name": "Einbeiniges Kreuzheben",
+      "description": "Einbeiniges Hüftbeugen mit dem eigenen Körpergewicht.",
+      "instructions": "Beuge dich in der Hüfte auf einem Bein nach vorn, während das andere nach hinten ausgestreckt wird, und richte dich dann wieder auf.",
+      "safety_info": "Halte den Rücken gerade und das Standknie leicht gebeugt."
+    },
+    {
+      "module_name": "Jump Squats",
+      "display_name": "Sprung-Kniebeugen",
+      "description": "Explosiver Kniebeugensprung für die Kraft der Beine.",
+      "instructions": "Gehe bis zur Parallelen in die Kniebeuge und springe so hoch wie möglich, dann lande weich in der nächsten Wiederholung.",
+      "safety_info": "Lande auf den Fußballen mit gebeugten Knien; höre auf, wenn die Technik nachlässt."
+    },
+    {
+      "module_name": "Savasana",
+      "display_name": "Savasana",
+      "description": "(Totenstellung) Vollständige Ruhehaltung, die die Praxis abschließt und den Körper die Arbeit verarbeiten lässt.",
+      "instructions": "Lege dich auf den Rücken, Beine entspannt und Arme neben dem Körper, Handflächen nach oben, und lass den Atem natürlich werden.",
+      "safety_info": "Lege ein Kissen unter die Knie, wenn der untere Rücken unangenehm ist; decke dich zu, wenn dir kalt ist."
+    },
+    {
+      "module_name": "Supta Matsyendrasana",
+      "display_name": "Liegende Drehung",
+      "description": "(Supta Matsyendrasana) Sanfte Drehung in Rückenlage, die Wirbelsäule und Hüften löst.",
+      "instructions": "Lege dich auf den Rücken, führe ein Knie quer über den Körper zur gegenüberliegenden Seite und öffne den anderen Arm; halte die Hälfte der Atemzüge auf jeder Seite.",
+      "safety_info": "Halte beide Schultern am Boden; löse die Drehung, wenn du ein Zwicken im unteren Rücken spürst."
+    },
+    {
+      "module_name": "Fang Song",
+      "display_name": "Fang Song",
+      "description": "(Lockerungsübungen) Sanfte Gelenkmobilisation von Nacken, Schultern, Wirbelsäule, Hüften, Knien und Knöcheln zur Vorbereitung auf die Form.",
+      "instructions": "Stehe mit schulterbreit geöffneten Füßen und kreise langsam jedes Gelenk vom Nacken bis zu den Knöcheln, dabei ruhig atmen.",
+      "safety_info": "Bewege dich in einem angenehmen Bereich; halte die Knie weich und höre bei Schmerzen auf."
+    },
+    {
+      "module_name": "Zhan Zhuang",
+      "display_name": "Zhan Zhuang",
+      "description": "(Stehende Säule) Stehende Meditation, die Verwurzelung, Haltung und Ruhe vor der Form aufbaut.",
+      "instructions": "Stehe mit schulterbreit geöffneten Füßen, Knien leicht gebeugt und Armen rund, als würdest du einen großen Ball vor der Brust halten, und atme langsam.",
+      "safety_info": "Halte die Knie weich und die Schultern entspannt; verkürze das Halten, wenn die Oberschenkel zittern oder schmerzen."
+    }
+  ],
+  "directives": [
+    {
+      "directive_name": "FAT_BURNING",
+      "directive_description": "Protokoll zur Stoffwechselbeschleunigung"
+    },
+    {
+      "directive_name": "CARDIO_ENHANCEMENT",
+      "directive_description": "System zur Optimierung des Herz-Kreislauf-Systems"
+    },
+    {
+      "directive_name": "STRENGTH_MATRIX",
+      "directive_description": "Sequenz zur Muskelkräftigung"
+    },
+    {
+      "directive_name": "ENDURANCE_GRID",
+      "directive_description": "Rahmenwerk zur Steigerung der Ausdauer"
+    },
+    {
+      "directive_name": "NEURAL_FLOW",
+      "directive_description": "Neuro-synaptische Synchronisation"
+    },
+    {
+      "directive_name": "EQUINOX",
+      "directive_description": "Sequenz für Gleichgewicht und langsame Flow-Synchronisation"
+    },
+    {
+      "directive_name": "APEX",
+      "directive_description": "Protokoll für supramaximale anaerobe Spitzenbelastung"
+    }
+  ],
+  "ranks": [
+    {
+      "rank_level": 1,
+      "rank_name": "KADETT"
+    },
+    {
+      "rank_level": 2,
+      "rank_name": "ERWEITERT"
+    },
+    {
+      "rank_level": 3,
+      "rank_name": "ROOT"
+    }
+  ]
+}

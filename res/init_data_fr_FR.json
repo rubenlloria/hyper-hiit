@@ -1,0 +1,493 @@
+{
+  "version": "0.8",
+  "description": "Pack de langue français pour hyper//hiit. Contient les textes des modules, directives et rangs.",
+  "type": "language",
+  "language": "fr_FR",
+  "modules": [
+    {
+      "module_name": "Rest",
+      "display_name": "Repos",
+      "description": "Période de récupération active ou passive.",
+      "instructions": "Prends le temps nécessaire pour te reposer et respirer profondément.",
+      "safety_info": "Ne t'assieds pas brusquement ; garde un léger mouvement."
+    },
+    {
+      "module_name": "Burpees",
+      "display_name": "Burpees",
+      "description": "Séquence de planche, pompe et saut.",
+      "instructions": "Debout, descends en planche, fais une pompe, ramène les pieds vers les mains et saute explosivement vers le haut.",
+      "safety_info": "Garde le gainage ferme pour éviter l'hyperextension lombaire pendant le saut."
+    },
+    {
+      "module_name": "Sit-ups",
+      "display_name": "Abdominaux",
+      "description": "Exercice de flexion abdominale.",
+      "instructions": "Allongé sur le dos, genoux fléchis, monte le buste vers les genoux.",
+      "safety_info": "Garde le gainage ferme ; ne tire pas sur la nuque."
+    },
+    {
+      "module_name": "Lunges",
+      "display_name": "Fentes",
+      "description": "Fentes alternées vers l'avant.",
+      "instructions": "Fais un pas en avant et descends les hanches jusqu'à ce que les deux genoux forment un angle de 90 degrés.",
+      "safety_info": "Garde le genou avant aligné avec la cheville ; ne le laisse pas dépasser la pointe du pied."
+    },
+    {
+      "module_name": "Jumping Jacks",
+      "display_name": "Jumping Jacks",
+      "description": "Saut cardio explosif du corps entier.",
+      "instructions": "Saute en écartant les jambes et en levant les bras au-dessus de la tête.",
+      "safety_info": "Réceptionne-toi en douceur sur l'avant des pieds."
+    },
+    {
+      "module_name": "Squat Thrusts",
+      "display_name": "Squat thrusts",
+      "description": "Burpee sans la pompe ni le saut.",
+      "instructions": "Descends en planche et ramène rapidement les pieds vers les mains.",
+      "safety_info": "Garde le dos droit en position de planche."
+    },
+    {
+      "module_name": "Mountain Climbers",
+      "display_name": "Grimpeurs",
+      "description": "Stabilité dynamique du gainage et cardio.",
+      "instructions": "En planche, ramène les genoux vers la poitrine avec un mouvement de course alterné.",
+      "safety_info": "Garde les hanches à niveau ; ne rebondis pas de haut en bas."
+    },
+    {
+      "module_name": "Lateral Skaters",
+      "display_name": "Patineurs latéraux",
+      "description": "Sauts latéraux explosifs.",
+      "instructions": "Saute sur le côté, réceptionne-toi sur un pied et passe l'autre jambe derrière.",
+      "safety_info": "Concentre-toi sur l'équilibre et sur des réceptions contrôlées."
+    },
+    {
+      "module_name": "High Knees",
+      "display_name": "Genoux hauts",
+      "description": "Course sur place avec élévation exagérée des genoux.",
+      "instructions": "Monte les genoux aussi haut que possible en courant sur place.",
+      "safety_info": "Reste sur l'avant des pieds ; balance les bras pour prendre de l'élan."
+    },
+    {
+      "module_name": "Diamond Push-ups",
+      "display_name": "Pompes diamant",
+      "description": "Pompe mains rapprochées avec dominante triceps.",
+      "instructions": "Forme un diamant avec les mains sous la poitrine et descends le corps.",
+      "safety_info": "Garde les coudes près des côtes."
+    },
+    {
+      "module_name": "Archer Squats",
+      "display_name": "Squats de l'archer",
+      "description": "Squat unilatéral qui charge une jambe.",
+      "instructions": "Descends sur le côté en gardant une jambe complètement tendue.",
+      "safety_info": "Appuie le poids sur le talon de la jambe qui fléchit."
+    },
+    {
+      "module_name": "V-Ups",
+      "display_name": "Relevés en V",
+      "description": "Pliage explosif du gainage en V.",
+      "instructions": "Lève simultanément le buste et les jambes pour toucher les orteils en l'air.",
+      "safety_info": "Évite de tirer sur la nuque ; utilise la force des abdominaux."
+    },
+    {
+      "module_name": "Pike Push-ups",
+      "display_name": "Pompes pike",
+      "description": "Pompe à dominante épaules.",
+      "instructions": "En position de V (hanches en haut), descends la tête vers les mains.",
+      "safety_info": "Regarde vers les pieds pour garder la nuque alignée."
+    },
+    {
+      "module_name": "Step-ups",
+      "display_name": "Montées sur marche",
+      "description": "Force des jambes sur une surface surélevée.",
+      "instructions": "Monte sur une chaise ou une caisse et redresse-toi complètement.",
+      "safety_info": "Assure-toi que la surface est stable et sûre."
+    },
+    {
+      "module_name": "Glute Bridges",
+      "display_name": "Pont fessier",
+      "description": "Activation de la chaîne postérieure.",
+      "instructions": "Allongé sur le dos, lève les hanches vers le plafond et serre les fessiers.",
+      "safety_info": "Ne cambre pas excessivement le bas du dos en haut du mouvement."
+    },
+    {
+      "module_name": "Lateral Shuffles",
+      "display_name": "Déplacements latéraux",
+      "description": "Mouvement athlétique d'un côté à l'autre.",
+      "instructions": "Reste bas, genoux mi-fléchis, et déplace-toi latéralement.",
+      "safety_info": "Ne croise pas les pieds ; garde la poitrine haute."
+    },
+    {
+      "module_name": "Butt Kicks",
+      "display_name": "Talons-fesses",
+      "description": "Mouvement rapide des talons vers les fessiers.",
+      "instructions": "Trottine sur place en montant les talons jusqu'à toucher les fessiers.",
+      "safety_info": "Garde une légère inclinaison vers l'avant et des réceptions douces."
+    },
+    {
+      "module_name": "Cross Jacks",
+      "display_name": "Cross Jacks",
+      "description": "Variante du jumping jack avec croisement des bras et des jambes.",
+      "instructions": "Saute et croise alternativement les bras et les jambes devant toi.",
+      "safety_info": "Garde des mouvements fluides et les épaules relâchées."
+    },
+    {
+      "module_name": "Seal Jacks",
+      "display_name": "Seal Jacks",
+      "description": "Jumping jack avec claquements horizontaux des bras.",
+      "instructions": "Ouvre et ferme les bras à l'horizontale en sautant.",
+      "safety_info": "Concentre-toi sur l'ouverture de la poitrine et le recul des omoplates."
+    },
+    {
+      "module_name": "Shadow Boxing",
+      "display_name": "Boxe dans le vide",
+      "description": "Coups dynamiques et rythmés.",
+      "instructions": "Enchaîne jabs et directs avec un jeu de jambes léger.",
+      "safety_info": "Ne bloque pas complètement les coudes en frappant."
+    },
+    {
+      "module_name": "Fast Feet",
+      "display_name": "Pieds rapides",
+      "description": "Changement rapide d'appuis à faible impact.",
+      "instructions": "Cours sur place avec des pas très courts et rapides.",
+      "safety_info": "Garde les hanches basses et appuie-toi sur l'avant des pieds."
+    },
+    {
+      "module_name": "Hollow Rocks",
+      "display_name": "Hollow rocks",
+      "description": "Balancement avancé de stabilisation du gainage.",
+      "instructions": "Maintiens la position hollow et balance-toi d'avant en arrière.",
+      "safety_info": "Le bas du dos doit rester collé au sol."
+    },
+    {
+      "module_name": "Bulgarian Split Squats",
+      "display_name": "Squats bulgares",
+      "description": "Squat unilatéral avec le pied arrière surélevé.",
+      "instructions": "Pose le pied arrière sur un banc et fais le squat sur la jambe avant.",
+      "safety_info": "Assure-toi que le genou avant ne s'effondre pas vers l'intérieur."
+    },
+    {
+      "module_name": "Plank Jacks",
+      "display_name": "Plank Jacks",
+      "description": "Planche dynamique avec sauts de jambes.",
+      "instructions": "En position de planche, saute en ouvrant et en fermant les pieds.",
+      "safety_info": "Garde les hanches à la hauteur des épaules ; évite qu'elles s'affaissent."
+    },
+    {
+      "module_name": "Decline Push-ups",
+      "display_name": "Pompes déclinées",
+      "description": "Pompe pieds surélevés pour le haut des pectoraux.",
+      "instructions": "Pieds sur un banc, fais des pompes en te concentrant sur les épaules.",
+      "safety_info": "Garde le gainage ferme pour éviter que le bas du dos se cambre."
+    },
+    {
+      "module_name": "Sumo Squats",
+      "display_name": "Squats sumo",
+      "description": "Squat jambes écartées pour travailler l'intérieur des cuisses.",
+      "instructions": "Pieds écartés, pointes vers l'extérieur ; descends profondément avec un petit rebond en bas.",
+      "safety_info": "Garde les genoux alignés avec les pointes de pieds."
+    },
+    {
+      "module_name": "Leg Raises",
+      "display_name": "Relevés de jambes",
+      "description": "Élévation abdominale inférieure.",
+      "instructions": "Allongé sur le dos, lève les jambes tendues jusqu'à 90 degrés.",
+      "safety_info": "Garde le bas du dos collé au sol pendant tout l'exercice."
+    },
+    {
+      "module_name": "Technical Push-ups",
+      "display_name": "Pompes techniques",
+      "description": "Pompes contrôlées axées sur la technique.",
+      "instructions": "Fais des pompes classiques avec un tempo lent (3 s de descente).",
+      "safety_info": "Privilégie la technique ; arrête-toi si elle se dégrade."
+    },
+    {
+      "module_name": "Scissor Kicks",
+      "display_name": "Ciseaux",
+      "description": "Battements de jambes horizontaux alternés.",
+      "instructions": "Allongé sur le dos, croise les jambes en alternant dessus et dessous.",
+      "safety_info": "Garde les jambes aussi droites que possible et le gainage actif."
+    },
+    {
+      "module_name": "Deadbug",
+      "display_name": "Deadbug",
+      "description": "Exercice de stabilité de flux neural.",
+      "instructions": "Allongé sur le dos, abaisse alternativement le bras et la jambe opposés.",
+      "safety_info": "Le mouvement lent et contrôlé est essentiel à la synchronisation neurale."
+    },
+    {
+      "module_name": "Reverse Lunges",
+      "display_name": "Fentes arrière",
+      "description": "Variante de fente vers l'arrière, plus douce pour les genoux.",
+      "instructions": "Fais un pas en arrière et descends les hanches jusqu'à ce que les deux genoux forment 90 degrés.",
+      "safety_info": "Garde le buste droit ; ne laisse pas le genou avant dépasser la pointe du pied."
+    },
+    {
+      "module_name": "Bicycle Crunches",
+      "display_name": "Crunchs vélo",
+      "description": "Crunch rotatif qui travaille les obliques.",
+      "instructions": "Simule un pédalage en amenant le coude vers le genou opposé.",
+      "safety_info": "Ne tire pas sur la nuque ; dirige le mouvement depuis l'abdomen."
+    },
+    {
+      "module_name": "Air Squats",
+      "display_name": "Squats",
+      "description": "Squat classique au poids du corps.",
+      "instructions": "Descends les hanches en gardant le dos droit puis redresse-toi.",
+      "safety_info": "Les talons doivent rester en contact avec le sol en permanence."
+    },
+    {
+      "module_name": "Shoulder Taps",
+      "display_name": "Touchers d'épaule",
+      "description": "Position de planche avec touchers alternés de l'épaule opposée, pour travailler la stabilité anti-rotation du gainage.",
+      "instructions": "En planche haute, pieds écartés, lève une main et touche l'épaule opposée, repose-la et alterne, en gardant les hanches immobiles.",
+      "safety_info": "Garde les hanches à niveau et évite de te balancer ; pose les genoux si les poignets ou le gainage fatiguent."
+    },
+    {
+      "module_name": "Push-ups",
+      "display_name": "Pompes",
+      "description": "Pompe classique avec amplitude complète.",
+      "instructions": "Descends la poitrine jusqu'au sol en gardant le corps bien aligné.",
+      "safety_info": "Garde le gainage actif pour éviter l'hyperextension lombaire."
+    },
+    {
+      "module_name": "Plank",
+      "display_name": "Planche",
+      "description": "Exercice statique de stabilisation du gainage axé sur l'anti-extension et l'alignement de la colonne.",
+      "instructions": "Garde une ligne droite de la tête aux talons, en appui sur les avant-bras et la pointe des pieds. Active fessiers et gainage pendant tout le maintien.",
+      "safety_info": "Évite l'hyperextension lombaire ; ne laisse pas les hanches s'affaisser. Garde la nuque neutre en regardant le sol."
+    },
+    {
+      "module_name": "Sukhasana",
+      "display_name": "Posture facile",
+      "description": "(Sukhasana) Posture assise de respiration tranquille pour ouvrir et clore une pratique.",
+      "instructions": "Assieds-toi jambes croisées et colonne droite, mains sur les genoux, et respire lentement et régulièrement.",
+      "safety_info": "Assieds-toi sur une couverture pliée ou un coussin si les hanches sont tendues."
+    },
+    {
+      "module_name": "Balasana",
+      "display_name": "Posture de l'enfant",
+      "description": "(Balasana) Flexion réparatrice des genoux pour les hanches et le bas du dos.",
+      "instructions": "Mets-toi à genoux et assieds-toi sur les talons, en inclinant le buste vers l'avant, les bras tendus.",
+      "safety_info": "Écarte les genoux si tu ressens une pression sur l'abdomen ou les genoux."
+    },
+    {
+      "module_name": "Marjaryasana-Bitilasana",
+      "display_name": "Chat-Vache",
+      "description": "(Marjaryasana-Bitilasana) Flux lent de flexion et d'extension de la colonne synchronisé avec la respiration.",
+      "instructions": "À quatre pattes, alterne dos rond et dos creux au rythme de l'inspiration et de l'expiration.",
+      "safety_info": "Bouge lentement ; ne force pas l'amplitude du cou."
+    },
+    {
+      "module_name": "Bhujangasana",
+      "display_name": "Cobra",
+      "description": "(Bhujangasana) Extension douce de la colonne pour le bas du dos et la poitrine.",
+      "instructions": "Allongé sur le ventre, pousse avec les mains pour soulever la poitrine en gardant les hanches au sol.",
+      "safety_info": "Garde les coudes légèrement fléchis ; ne force pas l'élévation si le bas du dos est sollicité."
+    },
+    {
+      "module_name": "Adho Mukha Svanasana",
+      "display_name": "Chien tête en bas",
+      "description": "(Adho Mukha Svanasana) Étirement en V inversé et ouverture des épaules.",
+      "instructions": "Depuis la planche, lève les hanches vers le haut et l'arrière, en poussant les talons vers le sol et la poitrine vers les cuisses.",
+      "safety_info": "Garde une légère flexion des genoux si les ischio-jambiers sont tendus ; ne bloque pas les coudes."
+    },
+    {
+      "module_name": "Uttanasana",
+      "display_name": "Flexion debout",
+      "description": "(Uttanasana) Relâchement des ischio-jambiers et de la colonne, debout.",
+      "instructions": "Penche-toi en avant depuis les hanches en laissant tomber la tête et les bras vers le sol.",
+      "safety_info": "Fléchis généreusement les genoux si tu sens une tension dans les ischio-jambiers ou le bas du dos."
+    },
+    {
+      "module_name": "Virabhadrasana II",
+      "display_name": "Guerrier II",
+      "description": "(Virabhadrasana II) Fente maintenue qui développe l'endurance des jambes et l'ouverture des hanches.",
+      "instructions": "Fléchis le genou avant à 90 degrés, étends les bras parallèlement au sol et regarde au-dessus de la main avant. Maintiens la moitié des respirations de chaque côté.",
+      "safety_info": "Garde le genou avant aligné avec la cheville ; ne le laisse pas s'effondrer vers l'intérieur."
+    },
+    {
+      "module_name": "Vrikshasana",
+      "display_name": "Posture de l'arbre",
+      "description": "(Vrikshasana) Posture d'équilibre sur une jambe.",
+      "instructions": "Enracine un pied et place la plante de l'autre sur l'intérieur du mollet ou de la cuisse, les mains au centre de la poitrine. Maintiens la moitié des respirations de chaque côté.",
+      "safety_info": "Évite d'appuyer le pied directement sur l'articulation du genou ; utilise un mur comme appui si nécessaire."
+    },
+    {
+      "module_name": "Setu Bandhasana",
+      "display_name": "Posture du pont",
+      "description": "(Setu Bandhasana) Flexion arrière maintenue qui ouvre les hanches, allongé sur le dos.",
+      "instructions": "Allongé sur le dos, genoux fléchis, pousse avec les pieds pour lever les hanches et maintiens la position.",
+      "safety_info": "Garde les genoux alignés vers l'avant ; évite qu'ils s'ouvrent vers l'extérieur."
+    },
+    {
+      "module_name": "Paschimottanasana",
+      "display_name": "Flexion assise",
+      "description": "(Paschimottanasana) Étirement assis des ischio-jambiers et du bas du dos.",
+      "instructions": "Assieds-toi jambes tendues et penche-toi en avant depuis les hanches, en cherchant à atteindre les pieds.",
+      "safety_info": "Garde une légère flexion des genoux si le bas du dos s'arrondit trop."
+    },
+    {
+      "module_name": "Surya Namaskar",
+      "display_name": "Salutation au soleil",
+      "description": "(Surya Namaskar) Séquence continue du corps entier qui unit respiration et mouvement.",
+      "instructions": "Enchaîne la flexion avant, la planche et les chiens tête en haut et tête en bas en un cycle continu.",
+      "safety_info": "Garde le mouvement lent et contrôlé ; évite de retenir ta respiration."
+    },
+    {
+      "module_name": "Qi Shi",
+      "display_name": "Qi Shi",
+      "description": "(Forme d'ouverture) Posture initiale qui pose le poids et la respiration avant la forme.",
+      "instructions": "Debout, pieds écartés à la largeur des épaules, lève et abaisse lentement les bras au rythme de la respiration.",
+      "safety_info": "Garde les genoux souples et le poids centré en permanence."
+    },
+    {
+      "module_name": "Yun Shou",
+      "display_name": "Yun Shou",
+      "description": "(Mains de nuage) Mouvement latéral lent et fluide de traction des bras.",
+      "instructions": "Déplace le poids d'un côté à l'autre tandis que les bras tracent de lents arcs circulaires devant le corps.",
+      "safety_info": "Garde le mouvement posé et continu ; assouplis les genoux en permanence."
+    },
+    {
+      "module_name": "Ye Ma Fen Zong",
+      "display_name": "Ye Ma Fen Zong",
+      "description": "(Séparer la crinière du cheval sauvage) Pas en diagonale avec transfert de poids qui coordonne bras et jambes.",
+      "instructions": "Fais un pas en diagonale vers l'avant pendant qu'un bras balaie vers le haut et l'extérieur et que l'autre descend et se replie vers l'arrière. Pratique les deux côtés dans le temps indiqué.",
+      "safety_info": "Garde des pas contrôlés et le genou avant aligné avec la cheville."
+    },
+    {
+      "module_name": "Lou Xi Ao Bu",
+      "display_name": "Lou Xi Ao Bu",
+      "description": "(Frotter le genou et pas en torsion) Forme de pas qui effleure le genou tout en pivotant le buste.",
+      "instructions": "Fais un pas en avant pendant qu'une main frôle le genou et que l'autre pousse vers l'avant à hauteur de poitrine. Pratique les deux côtés dans le temps indiqué.",
+      "safety_info": "Garde souple le genou qui avance et évite de l'avancer excessivement."
+    },
+    {
+      "module_name": "Shou Hui Pipa",
+      "display_name": "Shou Hui Pipa",
+      "description": "(Jouer du pipa) Transfert de poids maintenu avec les bras repliés comme s'ils tenaient un instrument.",
+      "instructions": "Porte le poids sur la jambe arrière, joins les mains devant la poitrine et maintiens la position.",
+      "safety_info": "Garde les épaules relâchées et éloignées des oreilles."
+    },
+    {
+      "module_name": "Jin Ji Du Li",
+      "display_name": "Jin Ji Du Li",
+      "description": "(Le coq d'or se tient sur une patte) Équilibre sur une jambe avec élévation lente du genou.",
+      "instructions": "Porte tout le poids sur une jambe et lève lentement le genou opposé en le maintenant avec contrôle. Pratique les deux côtés dans le temps indiqué.",
+      "safety_info": "Garde souple le genou d'appui ; utilise un mur comme appui si l'équilibre est limité."
+    },
+    {
+      "module_name": "Dao Juan Gong",
+      "display_name": "Dao Juan Gong",
+      "description": "(Repousser le singe) Flux lent de pas en arrière qui coordonne tout le corps.",
+      "instructions": "Recule en faisant des pas tandis qu'une main se replie et que l'autre pousse vers l'avant, en alternant les côtés de façon continue. Pratique les deux côtés dans le temps indiqué.",
+      "safety_info": "Garde des pas courts et contrôlés ; ne précipite pas le transfert de poids."
+    },
+    {
+      "module_name": "Bai He Liang Chi",
+      "display_name": "Bai He Liang Chi",
+      "description": "(La grue blanche déploie ses ailes) Flux lent de rotation du buste et d'élévation des bras pour la stabilité du gainage.",
+      "instructions": "Porte le poids sur la jambe arrière en levant un bras au-dessus de la tête et l'autre vers le bas, en pivotant doucement depuis le gainage. Pratique les deux côtés dans le temps indiqué.",
+      "safety_info": "Bouge lentement et garde le gainage ferme pendant toute la rotation."
+    },
+    {
+      "module_name": "Shi Zi Shou",
+      "display_name": "Shi Zi Shou",
+      "description": "(Mains croisées, forme de clôture) Forme de clôture qui rassemble et pose l'énergie à la fin de la séquence.",
+      "instructions": "Croise les poignets devant la poitrine ; puis ouvre lentement les bras et abaisse-les le long du corps.",
+      "safety_info": "Garde le mouvement lent et la respiration détendue."
+    },
+    {
+      "module_name": "Supermans",
+      "display_name": "Supermans",
+      "description": "Maintien d'extension dorsale à plat ventre pour la chaîne postérieure.",
+      "instructions": "Allongé sur le ventre, lève simultanément bras et jambes, serre le dos pendant une seconde et redescends.",
+      "safety_info": "Garde la nuque neutre ; n'hyperétends pas le bas du dos."
+    },
+    {
+      "module_name": "Single-Leg RDL",
+      "display_name": "Soulevé de terre unipodal",
+      "description": "Charnière de hanche sur une jambe au poids du corps.",
+      "instructions": "Penche-toi depuis la hanche sur une jambe pendant que l'autre s'étend vers l'arrière, puis redresse-toi.",
+      "safety_info": "Garde le dos droit et le genou d'appui légèrement fléchi."
+    },
+    {
+      "module_name": "Jump Squats",
+      "display_name": "Squats sautés",
+      "description": "Squat sauté explosif pour la puissance du bas du corps.",
+      "instructions": "Descends en squat jusqu'à la parallèle et saute aussi haut que possible, en te réceptionnant en douceur pour la répétition suivante.",
+      "safety_info": "Réceptionne-toi sur l'avant des pieds, genoux fléchis ; arrête-toi si la technique se dégrade."
+    },
+    {
+      "module_name": "Savasana",
+      "display_name": "Savasana",
+      "description": "(Relaxation finale) Posture de repos total qui clôt la pratique et laisse le corps intégrer le travail.",
+      "instructions": "Allongé sur le dos, jambes confortables et bras le long du corps, paumes vers le haut, laisse la respiration être naturelle.",
+      "safety_info": "Si tu as des gênes lombaires, place un coussin sous les genoux ; couvre-toi si tu as froid."
+    },
+    {
+      "module_name": "Supta Matsyendrasana",
+      "display_name": "Torsion allongée",
+      "description": "(Supta Matsyendrasana) Torsion douce allongée qui libère la colonne et les hanches.",
+      "instructions": "Allongé sur le dos, croise un genou vers le côté opposé et ouvre l'autre bras ; maintiens la moitié des respirations de chaque côté.",
+      "safety_info": "Garde les deux épaules au sol ; sors de la torsion si tu ressens un pincement dans le bas du dos."
+    },
+    {
+      "module_name": "Fang Song",
+      "display_name": "Fang Song",
+      "description": "(Exercices de relâchement) Mobilisation articulaire douce du cou, des épaules, de la colonne, des hanches, des genoux et des chevilles pour préparer la forme.",
+      "instructions": "Debout, pieds écartés à la largeur des épaules, fais tourner lentement chaque articulation du cou aux chevilles, en respirant calmement.",
+      "safety_info": "Bouge dans une amplitude confortable ; garde les genoux souples et arrête-toi à la moindre douleur."
+    },
+    {
+      "module_name": "Zhan Zhuang",
+      "display_name": "Zhan Zhuang",
+      "description": "(Posture du pieu) Méditation debout qui développe l'ancrage, la posture et le calme avant la forme.",
+      "instructions": "Debout, pieds écartés à la largeur des épaules, genoux légèrement fléchis et bras arrondis comme si tu enlaçais un gros ballon devant la poitrine, et respire lentement.",
+      "safety_info": "Garde les genoux souples et les épaules relâchées ; raccourcis le maintien si les cuisses tremblent ou font mal."
+    }
+  ],
+  "directives": [
+    {
+      "directive_name": "FAT_BURNING",
+      "directive_description": "Protocole d'accélération métabolique"
+    },
+    {
+      "directive_name": "CARDIO_ENHANCEMENT",
+      "directive_description": "Système d'optimisation cardiovasculaire"
+    },
+    {
+      "directive_name": "STRENGTH_MATRIX",
+      "directive_description": "Séquence de renforcement musculaire"
+    },
+    {
+      "directive_name": "ENDURANCE_GRID",
+      "directive_description": "Cadre d'amélioration de l'endurance"
+    },
+    {
+      "directive_name": "NEURAL_FLOW",
+      "directive_description": "Synchronisation neurosynaptique"
+    },
+    {
+      "directive_name": "EQUINOX",
+      "directive_description": "Séquence d'équilibre et de synchronisation à flux lent"
+    },
+    {
+      "directive_name": "APEX",
+      "directive_description": "Protocole de pic anaérobie suprême"
+    }
+  ],
+  "ranks": [
+    {
+      "rank_level": 1,
+      "rank_name": "DÉBUTANT"
+    },
+    {
+      "rank_level": 2,
+      "rank_name": "AVANCÉ"
+    },
+    {
+      "rank_level": 3,
+      "rank_name": "ROOT"
+    }
+  ]
+}

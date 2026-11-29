@@ -110,7 +110,12 @@ qt_add_qml_module(hyper-hiit
     RESOURCES
         res/init_data.json
         res/init_data_ca_ES.json
+        res/init_data_de_DE.json
         res/init_data_es_ES.json
+        res/init_data_fr_FR.json
+        res/init_data_it_IT.json
+        res/init_data_pt_BR.json
+        res/init_data_ru_RU.json
         gpl3_header.txt
         authors.txt
         LICENSE

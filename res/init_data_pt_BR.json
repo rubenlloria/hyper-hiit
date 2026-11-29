@@ -1,0 +1,493 @@
+{
+  "version": "0.8",
+  "description": "Pacote de idioma português (Brasil) para hyper//hiit. Contém os textos de módulos, diretivas e ranks.",
+  "type": "language",
+  "language": "pt_BR",
+  "modules": [
+    {
+      "module_name": "Rest",
+      "display_name": "Descanso",
+      "description": "Período de recuperação ativa ou passiva.",
+      "instructions": "Reserve o tempo necessário para descansar e respirar profundamente.",
+      "safety_info": "Não se sente de repente; mantenha um leve movimento."
+    },
+    {
+      "module_name": "Burpees",
+      "display_name": "Burpees",
+      "description": "Sequência de prancha, flexão e salto.",
+      "instructions": "Em pé, desça para a prancha, faça uma flexão, leve os pés em direção às mãos e salte explosivamente para cima.",
+      "safety_info": "Mantenha o core firme para evitar a hiperextensão lombar durante o salto."
+    },
+    {
+      "module_name": "Sit-ups",
+      "display_name": "Abdominais",
+      "description": "Exercício de flexão abdominal.",
+      "instructions": "Deitado de barriga para cima com os joelhos flexionados, eleve o tronco em direção aos joelhos.",
+      "safety_info": "Mantenha o core firme; não puxe o pescoço."
+    },
+    {
+      "module_name": "Lunges",
+      "display_name": "Afundos",
+      "description": "Afundos alternados para a frente.",
+      "instructions": "Dê um passo à frente e abaixe o quadril até que os dois joelhos formem um ângulo de 90 graus.",
+      "safety_info": "Mantenha o joelho da frente alinhado com o tornozelo; não deixe que ultrapasse a ponta do pé."
+    },
+    {
+      "module_name": "Jumping Jacks",
+      "display_name": "Jumping Jacks",
+      "description": "Salto cardio explosivo de corpo inteiro.",
+      "instructions": "Salte abrindo as pernas e levantando os braços acima da cabeça.",
+      "safety_info": "Aterrisse suavemente na parte da frente dos pés."
+    },
+    {
+      "module_name": "Squat Thrusts",
+      "display_name": "Squat thrusts",
+      "description": "Burpee sem a flexão nem o salto.",
+      "instructions": "Desça para a prancha e leve rapidamente os pés de volta em direção às mãos.",
+      "safety_info": "Mantenha as costas retas na posição de prancha."
+    },
+    {
+      "module_name": "Mountain Climbers",
+      "display_name": "Mountain climbers",
+      "description": "Estabilidade dinâmica do core e cardio.",
+      "instructions": "Na prancha, leve os joelhos em direção ao peito com um movimento de corrida alternado.",
+      "safety_info": "Mantenha o quadril nivelado; não fique balançando para cima e para baixo."
+    },
+    {
+      "module_name": "Lateral Skaters",
+      "display_name": "Patinadores laterais",
+      "description": "Saltos laterais explosivos.",
+      "instructions": "Salte para um lado, aterrisse em um pé e leve o outro para trás.",
+      "safety_info": "Concentre-se no equilíbrio e em aterrissagens controladas."
+    },
+    {
+      "module_name": "High Knees",
+      "display_name": "Joelhos altos",
+      "description": "Corrida no lugar com elevação exagerada dos joelhos.",
+      "instructions": "Leve os joelhos o mais alto possível enquanto corre no lugar.",
+      "safety_info": "Fique na parte da frente dos pés; movimente os braços para ganhar impulso."
+    },
+    {
+      "module_name": "Diamond Push-ups",
+      "display_name": "Flexões diamante",
+      "description": "Flexão com mãos juntas e predomínio do tríceps.",
+      "instructions": "Forme um diamante com as mãos sob o peito e abaixe o corpo.",
+      "safety_info": "Mantenha os cotovelos próximos às costelas."
+    },
+    {
+      "module_name": "Archer Squats",
+      "display_name": "Agachamentos do arqueiro",
+      "description": "Agachamento unilateral que sobrecarrega uma perna.",
+      "instructions": "Desça lateralmente mantendo uma perna completamente estendida.",
+      "safety_info": "Apoie o peso no calcanhar da perna que flexiona."
+    },
+    {
+      "module_name": "V-Ups",
+      "display_name": "Abdominais em V",
+      "description": "Dobra explosiva do core em V.",
+      "instructions": "Eleve ao mesmo tempo o tronco e as pernas para tocar a ponta dos pés no ar.",
+      "safety_info": "Evite puxar o pescoço; use a força abdominal."
+    },
+    {
+      "module_name": "Pike Push-ups",
+      "display_name": "Flexões pike",
+      "description": "Flexão com predomínio dos ombros.",
+      "instructions": "Na posição de V (quadril para cima), abaixe a cabeça em direção às mãos.",
+      "safety_info": "Olhe para os pés para manter o alinhamento do pescoço."
+    },
+    {
+      "module_name": "Step-ups",
+      "display_name": "Step-ups",
+      "description": "Força das pernas sobre uma superfície elevada.",
+      "instructions": "Suba em uma cadeira ou caixa e fique totalmente em pé.",
+      "safety_info": "Certifique-se de que a superfície seja estável e segura."
+    },
+    {
+      "module_name": "Glute Bridges",
+      "display_name": "Ponte de glúteos",
+      "description": "Ativação da cadeia posterior.",
+      "instructions": "Deitado de barriga para cima, eleve o quadril em direção ao teto e contraia os glúteos.",
+      "safety_info": "Não arqueie demais a lombar na parte alta."
+    },
+    {
+      "module_name": "Lateral Shuffles",
+      "display_name": "Deslocamentos laterais",
+      "description": "Movimento atlético de um lado para o outro.",
+      "instructions": "Mantenha-se baixo, com os joelhos semiflexionados, e desloque-se lateralmente.",
+      "safety_info": "Não cruze os pés; mantenha o peito erguido."
+    },
+    {
+      "module_name": "Butt Kicks",
+      "display_name": "Calcanhares aos glúteos",
+      "description": "Movimento rápido dos calcanhares em direção aos glúteos.",
+      "instructions": "Trote no lugar levando os calcanhares para cima até tocar os glúteos.",
+      "safety_info": "Mantenha uma leve inclinação para a frente e aterrissagens suaves."
+    },
+    {
+      "module_name": "Cross Jacks",
+      "display_name": "Cross Jacks",
+      "description": "Variação do jumping jack cruzando braços e pernas.",
+      "instructions": "Salte e cruze os braços e as pernas alternadamente à frente.",
+      "safety_info": "Mantenha os movimentos fluidos e os ombros relaxados."
+    },
+    {
+      "module_name": "Seal Jacks",
+      "display_name": "Seal Jacks",
+      "description": "Jumping jack com palmas horizontais dos braços.",
+      "instructions": "Abra e feche os braços na horizontal enquanto salta.",
+      "safety_info": "Concentre-se em abrir o peito e recuar as escápulas."
+    },
+    {
+      "module_name": "Shadow Boxing",
+      "display_name": "Boxe de sombra",
+      "description": "Golpes dinâmicos e rítmicos.",
+      "instructions": "Faça jabs e diretos com um jogo de pernas leve.",
+      "safety_info": "Não trave totalmente os cotovelos ao golpear."
+    },
+    {
+      "module_name": "Fast Feet",
+      "display_name": "Pés rápidos",
+      "description": "Troca rápida de apoios de baixo impacto.",
+      "instructions": "Corra no lugar com passos muito curtos e rápidos.",
+      "safety_info": "Mantenha o quadril baixo e apoie-se na parte da frente dos pés."
+    },
+    {
+      "module_name": "Hollow Rocks",
+      "display_name": "Hollow rocks",
+      "description": "Balanço avançado de estabilização do core.",
+      "instructions": "Mantenha a posição hollow e balance para a frente e para trás.",
+      "safety_info": "A lombar deve permanecer colada ao chão."
+    },
+    {
+      "module_name": "Bulgarian Split Squats",
+      "display_name": "Agachamentos búlgaros",
+      "description": "Agachamento unilateral com o pé de trás elevado.",
+      "instructions": "Apoie o pé de trás em um banco e agache sobre a perna da frente.",
+      "safety_info": "Certifique-se de que o joelho da frente não ceda para dentro."
+    },
+    {
+      "module_name": "Plank Jacks",
+      "display_name": "Plank Jacks",
+      "description": "Prancha dinâmica com saltos de pernas.",
+      "instructions": "Na posição de prancha, salte abrindo e fechando os pés.",
+      "safety_info": "Mantenha o quadril na altura dos ombros; evite que ele afunde."
+    },
+    {
+      "module_name": "Decline Push-ups",
+      "display_name": "Flexões declinadas",
+      "description": "Flexão com os pés elevados para a parte superior do peito.",
+      "instructions": "Com os pés em um banco, faça flexões concentrando-se nos ombros.",
+      "safety_info": "Mantenha o core firme para evitar que a lombar arqueie."
+    },
+    {
+      "module_name": "Sumo Squats",
+      "display_name": "Agachamentos sumô",
+      "description": "Agachamento com pernas abertas para trabalhar a parte interna da coxa.",
+      "instructions": "Pés afastados e pontas para fora; desça profundamente com um pequeno rebote embaixo.",
+      "safety_info": "Mantenha os joelhos alinhados com as pontas dos pés."
+    },
+    {
+      "module_name": "Leg Raises",
+      "display_name": "Elevações de pernas",
+      "description": "Elevação abdominal inferior.",
+      "instructions": "Deitado de barriga para cima, eleve as pernas estendidas até 90 graus.",
+      "safety_info": "Mantenha a lombar colada ao chão durante todo o exercício."
+    },
+    {
+      "module_name": "Technical Push-ups",
+      "display_name": "Flexões técnicas",
+      "description": "Flexões controladas focadas na técnica.",
+      "instructions": "Faça flexões padrão com tempo lento (3 s de descida).",
+      "safety_info": "Priorize a técnica; pare se ela piorar."
+    },
+    {
+      "module_name": "Scissor Kicks",
+      "display_name": "Tesouras",
+      "description": "Chutes horizontais alternados com as pernas.",
+      "instructions": "Deitado de barriga para cima, cruze as pernas alternando por cima e por baixo.",
+      "safety_info": "Mantenha as pernas o mais retas possível e o core ativo."
+    },
+    {
+      "module_name": "Deadbug",
+      "display_name": "Dead bug",
+      "description": "Exercício de estabilidade de fluxo neural.",
+      "instructions": "Deitado de barriga para cima, abaixe alternadamente o braço e a perna opostos.",
+      "safety_info": "O movimento lento e controlado é essencial para a sincronização neural."
+    },
+    {
+      "module_name": "Reverse Lunges",
+      "display_name": "Afundos para trás",
+      "description": "Variação de afundo para trás, mais gentil com os joelhos.",
+      "instructions": "Dê um passo para trás e abaixe o quadril até que os dois joelhos formem 90 graus.",
+      "safety_info": "Mantenha o tronco ereto; não deixe o joelho da frente ultrapassar a ponta do pé."
+    },
+    {
+      "module_name": "Bicycle Crunches",
+      "display_name": "Abdominais bicicleta",
+      "description": "Abdominal rotacional que trabalha os oblíquos.",
+      "instructions": "Simule uma pedalada levando o cotovelo em direção ao joelho oposto.",
+      "safety_info": "Não puxe o pescoço; conduza o movimento a partir do abdômen."
+    },
+    {
+      "module_name": "Air Squats",
+      "display_name": "Agachamentos livres",
+      "description": "Agachamento padrão com o peso do corpo.",
+      "instructions": "Abaixe o quadril mantendo as costas retas e volte a ficar em pé.",
+      "safety_info": "Os calcanhares devem permanecer em contato com o chão o tempo todo."
+    },
+    {
+      "module_name": "Shoulder Taps",
+      "display_name": "Toques no ombro",
+      "description": "Posição de prancha com toques alternados no ombro oposto, para trabalhar a estabilidade antirrotação do core.",
+      "instructions": "Na prancha alta com os pés afastados, levante uma mão e toque o ombro oposto, volte a apoiá-la e alterne, mantendo o quadril parado.",
+      "safety_info": "Mantenha o quadril nivelado e evite balançar; apoie os joelhos se os punhos ou o core cansarem."
+    },
+    {
+      "module_name": "Push-ups",
+      "display_name": "Flexões",
+      "description": "Flexão padrão com amplitude completa de movimento.",
+      "instructions": "Abaixe o peito até o chão mantendo o corpo em linha reta.",
+      "safety_info": "Mantenha o core ativado para evitar a hiperextensão lombar."
+    },
+    {
+      "module_name": "Plank",
+      "display_name": "Prancha",
+      "description": "Exercício estático de estabilização do core focado na antiextensão e no alinhamento da coluna.",
+      "instructions": "Mantenha uma linha reta da cabeça aos calcanhares, apoiado nos antebraços e na ponta dos pés. Ative glúteos e core durante toda a sustentação.",
+      "safety_info": "Evite a hiperextensão lombar; não deixe o quadril afundar. Mantenha o pescoço neutro olhando para o chão."
+    },
+    {
+      "module_name": "Sukhasana",
+      "display_name": "Postura fácil",
+      "description": "(Sukhasana) Postura sentada de respiração tranquila para abrir e encerrar uma prática.",
+      "instructions": "Sente-se de pernas cruzadas com a coluna ereta, as mãos sobre os joelhos, e respire de forma lenta e uniforme.",
+      "safety_info": "Sente-se sobre um cobertor dobrado ou uma almofada se os quadris estiverem tensos."
+    },
+    {
+      "module_name": "Balasana",
+      "display_name": "Postura da criança",
+      "description": "(Balasana) Flexão restauradora dos joelhos para quadris e lombar.",
+      "instructions": "Ajoelhe-se e sente-se sobre os calcanhares, inclinando o tronco para a frente com os braços estendidos.",
+      "safety_info": "Afaste os joelhos se sentir pressão no abdômen ou nos joelhos."
+    },
+    {
+      "module_name": "Marjaryasana-Bitilasana",
+      "display_name": "Gato-Vaca",
+      "description": "(Marjaryasana-Bitilasana) Fluxo lento de flexão e extensão da coluna sincronizado com a respiração.",
+      "instructions": "Em quatro apoios, alterne entre arquear e arredondar a coluna no ritmo da inspiração e da expiração.",
+      "safety_info": "Mova-se devagar; não force a amplitude de movimento do pescoço."
+    },
+    {
+      "module_name": "Bhujangasana",
+      "display_name": "Cobra",
+      "description": "(Bhujangasana) Extensão suave da coluna para a lombar e o peito.",
+      "instructions": "Deitado de bruços, empurre com as mãos para elevar o peito mantendo o quadril no chão.",
+      "safety_info": "Mantenha os cotovelos levemente flexionados; não force a elevação se ela sobrecarregar a lombar."
+    },
+    {
+      "module_name": "Adho Mukha Svanasana",
+      "display_name": "Cachorro olhando para baixo",
+      "description": "(Adho Mukha Svanasana) Alongamento em V invertido e abertura dos ombros.",
+      "instructions": "A partir da prancha, eleve o quadril para cima e para trás, empurrando os calcanhares em direção ao chão e o peito em direção às coxas.",
+      "safety_info": "Mantenha uma leve flexão nos joelhos se os posteriores da coxa estiverem tensos; não trave os cotovelos."
+    },
+    {
+      "module_name": "Uttanasana",
+      "display_name": "Flexão em pé",
+      "description": "(Uttanasana) Liberação dos posteriores da coxa e da coluna em pé.",
+      "instructions": "Incline-se para a frente a partir do quadril, deixando a cabeça e os braços caírem em direção ao chão.",
+      "safety_info": "Flexione generosamente os joelhos se sentir tensão nos posteriores da coxa ou na lombar."
+    },
+    {
+      "module_name": "Virabhadrasana II",
+      "display_name": "Guerreiro II",
+      "description": "(Virabhadrasana II) Afundo sustentado que desenvolve a resistência das pernas e a abertura do quadril.",
+      "instructions": "Flexione o joelho da frente a 90 graus, estenda os braços paralelos ao chão e olhe por cima da mão da frente. Mantenha metade das respirações de cada lado.",
+      "safety_info": "Mantenha o joelho da frente alinhado com o tornozelo; não deixe que ele ceda para dentro."
+    },
+    {
+      "module_name": "Vrikshasana",
+      "display_name": "Postura da árvore",
+      "description": "(Vrikshasana) Postura de equilíbrio sobre uma perna.",
+      "instructions": "Enraíze um pé e coloque a sola do outro na parte interna da panturrilha ou da coxa, com as mãos no centro do peito. Mantenha metade das respirações de cada lado.",
+      "safety_info": "Evite apoiar o pé diretamente sobre a articulação do joelho; use uma parede como apoio se precisar."
+    },
+    {
+      "module_name": "Setu Bandhasana",
+      "display_name": "Postura da ponte",
+      "description": "(Setu Bandhasana) Flexão para trás sustentada que abre os quadris, deitado de costas.",
+      "instructions": "Deitado de barriga para cima com os joelhos flexionados, empurre com os pés para elevar o quadril e mantenha a posição.",
+      "safety_info": "Mantenha os joelhos alinhados para a frente; evite que se abram para fora."
+    },
+    {
+      "module_name": "Paschimottanasana",
+      "display_name": "Flexão sentada",
+      "description": "(Paschimottanasana) Alongamento sentado dos posteriores da coxa e da lombar.",
+      "instructions": "Sente-se com as pernas estendidas e incline-se para a frente a partir do quadril, alcançando os pés.",
+      "safety_info": "Mantenha uma leve flexão nos joelhos se a lombar arredondar demais."
+    },
+    {
+      "module_name": "Surya Namaskar",
+      "display_name": "Saudação ao sol",
+      "description": "(Surya Namaskar) Sequência contínua de corpo inteiro que une respiração e movimento.",
+      "instructions": "Flua pela flexão para a frente, pela prancha e pelos cachorros olhando para cima e para baixo em um ciclo contínuo.",
+      "safety_info": "Mantenha o movimento lento e controlado; evite prender a respiração."
+    },
+    {
+      "module_name": "Qi Shi",
+      "display_name": "Qi Shi",
+      "description": "(Forma de abertura) Postura inicial que assenta o peso e a respiração antes da forma.",
+      "instructions": "Em pé com os pés na largura dos ombros, eleve e abaixe lentamente os braços no ritmo da respiração.",
+      "safety_info": "Mantenha os joelhos macios e o peso centrado o tempo todo."
+    },
+    {
+      "module_name": "Yun Shou",
+      "display_name": "Yun Shou",
+      "description": "(Mãos de nuvem) Movimento lateral lento e fluido de tração dos braços.",
+      "instructions": "Desloque o peso de um lado para o outro enquanto os braços traçam arcos circulares lentos de tração à frente do corpo.",
+      "safety_info": "Mantenha o movimento pausado e contínuo; suavize os joelhos o tempo todo."
+    },
+    {
+      "module_name": "Ye Ma Fen Zong",
+      "display_name": "Ye Ma Fen Zong",
+      "description": "(Separar a crina do cavalo selvagem) Passo diagonal com troca de peso que coordena braços e pernas.",
+      "instructions": "Dê um passo na diagonal para a frente enquanto um braço varre para cima e para fora e o outro desce e se recolhe para trás. Pratique os dois lados dentro do tempo indicado.",
+      "safety_info": "Mantenha os passos controlados e o joelho da frente alinhado com o tornozelo."
+    },
+    {
+      "module_name": "Lou Xi Ao Bu",
+      "display_name": "Lou Xi Ao Bu",
+      "description": "(Roçar o joelho e passo em torção) Forma de passos que roça o joelho enquanto gira o tronco.",
+      "instructions": "Dê um passo à frente enquanto uma mão roça o joelho e a outra empurra para a frente na altura do peito. Pratique os dois lados dentro do tempo indicado.",
+      "safety_info": "Mantenha macio o joelho que avança e evite adiantá-lo em excesso."
+    },
+    {
+      "module_name": "Shou Hui Pipa",
+      "display_name": "Shou Hui Pipa",
+      "description": "(Tocar o pipa) Troca de peso sustentada com os braços recolhidos como se segurassem um instrumento.",
+      "instructions": "Leve o peso para a perna de trás, junte as mãos à frente do peito e mantenha a posição.",
+      "safety_info": "Mantenha os ombros relaxados e longe das orelhas."
+    },
+    {
+      "module_name": "Jin Ji Du Li",
+      "display_name": "Jin Ji Du Li",
+      "description": "(O galo dourado se mantém sobre uma perna) Equilíbrio sobre uma perna com elevação lenta do joelho.",
+      "instructions": "Leve todo o peso para uma perna e eleve lentamente o joelho oposto, mantendo-o com controle. Pratique os dois lados dentro do tempo indicado.",
+      "safety_info": "Mantenha macio o joelho de apoio; use uma parede como apoio se o equilíbrio for limitado."
+    },
+    {
+      "module_name": "Dao Juan Gong",
+      "display_name": "Dao Juan Gong",
+      "description": "(Repelir o macaco) Fluxo lento de passos para trás que coordena o corpo inteiro.",
+      "instructions": "Dê passos para trás enquanto uma mão se recolhe e a outra empurra para a frente, alternando os lados de forma contínua. Pratique os dois lados dentro do tempo indicado.",
+      "safety_info": "Mantenha os passos curtos e controlados; não apresse a transferência de peso."
+    },
+    {
+      "module_name": "Bai He Liang Chi",
+      "display_name": "Bai He Liang Chi",
+      "description": "(A garça branca abre as asas) Fluxo lento de rotação do tronco e elevação dos braços para a estabilidade do core.",
+      "instructions": "Leve o peso para a perna de trás enquanto eleva um braço acima da cabeça e o outro para baixo, girando suavemente a partir do core. Pratique os dois lados dentro do tempo indicado.",
+      "safety_info": "Mova-se devagar e mantenha o core firme durante toda a rotação."
+    },
+    {
+      "module_name": "Shi Zi Shou",
+      "display_name": "Shi Zi Shou",
+      "description": "(Mãos cruzadas, forma de encerramento) Forma de encerramento que recolhe e assenta a energia ao final da sequência.",
+      "instructions": "Cruze os punhos à frente do peito; depois abra lentamente os braços e abaixe-os ao lado do corpo.",
+      "safety_info": "Mantenha o movimento lento e a respiração relaxada."
+    },
+    {
+      "module_name": "Supermans",
+      "display_name": "Supermans",
+      "description": "Sustentação de extensão dorsal de bruços para a cadeia posterior.",
+      "instructions": "Deitado de bruços, eleve braços e pernas ao mesmo tempo, contraia as costas por um segundo e desça.",
+      "safety_info": "Mantenha o pescoço neutro; não hiperextenda a lombar."
+    },
+    {
+      "module_name": "Single-Leg RDL",
+      "display_name": "Levantamento terra unilateral",
+      "description": "Dobradiça de quadril em uma perna com o peso do corpo.",
+      "instructions": "Incline-se a partir do quadril sobre uma perna enquanto a outra se estende para trás, e volte a ficar em pé.",
+      "safety_info": "Mantenha as costas retas e o joelho de apoio levemente flexionado."
+    },
+    {
+      "module_name": "Jump Squats",
+      "display_name": "Agachamentos com salto",
+      "description": "Salto de agachamento explosivo para a potência da parte inferior do corpo.",
+      "instructions": "Desça em agachamento até o paralelo e salte o mais alto possível, aterrissando suavemente para a próxima repetição.",
+      "safety_info": "Aterrisse na parte da frente dos pés com os joelhos flexionados; pare se a técnica piorar."
+    },
+    {
+      "module_name": "Savasana",
+      "display_name": "Savasana",
+      "description": "(Relaxamento final) Postura de repouso total que encerra a prática e deixa o corpo integrar o trabalho.",
+      "instructions": "Deitado de barriga para cima com as pernas confortáveis e os braços ao lado do corpo, palmas para cima, deixe a respiração natural.",
+      "safety_info": "Se tiver desconforto lombar, coloque uma almofada sob os joelhos; cubra-se se sentir frio."
+    },
+    {
+      "module_name": "Supta Matsyendrasana",
+      "display_name": "Torção deitada",
+      "description": "(Supta Matsyendrasana) Torção suave deitado que libera a coluna e os quadris.",
+      "instructions": "Deitado de barriga para cima, leve um joelho cruzado para o lado oposto e abra o outro braço; mantenha metade das respirações de cada lado.",
+      "safety_info": "Mantenha os dois ombros no chão; saia da torção se sentir um beliscão na lombar."
+    },
+    {
+      "module_name": "Fang Song",
+      "display_name": "Fang Song",
+      "description": "(Exercícios de soltura) Mobilização articular suave de pescoço, ombros, coluna, quadris, joelhos e tornozelos para preparar a forma.",
+      "instructions": "Em pé com os pés na largura dos ombros, gire lentamente cada articulação do pescoço aos tornozelos, respirando com calma.",
+      "safety_info": "Mova-se em uma amplitude confortável; mantenha os joelhos macios e pare diante de qualquer dor."
+    },
+    {
+      "module_name": "Zhan Zhuang",
+      "display_name": "Zhan Zhuang",
+      "description": "(Postura do poste) Meditação em pé que desenvolve o enraizamento, a postura e a calma antes da forma.",
+      "instructions": "Em pé com os pés na largura dos ombros, joelhos levemente flexionados e braços arredondados como se abraçasse uma bola grande à frente do peito, e respire lentamente.",
+      "safety_info": "Mantenha os joelhos macios e os ombros relaxados; encurte a sustentação se as coxas tremerem ou doerem."
+    }
+  ],
+  "directives": [
+    {
+      "directive_name": "FAT_BURNING",
+      "directive_description": "Protocolo de aceleração metabólica"
+    },
+    {
+      "directive_name": "CARDIO_ENHANCEMENT",
+      "directive_description": "Sistema de otimização cardiovascular"
+    },
+    {
+      "directive_name": "STRENGTH_MATRIX",
+      "directive_description": "Sequência de fortalecimento muscular"
+    },
+    {
+      "directive_name": "ENDURANCE_GRID",
+      "directive_description": "Estrutura de ampliação da resistência"
+    },
+    {
+      "directive_name": "NEURAL_FLOW",
+      "directive_description": "Sincronização neurossináptica"
+    },
+    {
+      "directive_name": "EQUINOX",
+      "directive_description": "Sequência de equilíbrio e sincronização de fluxo lento"
+    },
+    {
+      "directive_name": "APEX",
+      "directive_description": "Protocolo de pico anaeróbico supremo"
+    }
+  ],
+  "ranks": [
+    {
+      "rank_level": 1,
+      "rank_name": "NOVATO"
+    },
+    {
+      "rank_level": 2,
+      "rank_name": "AVANÇADO"
+    },
+    {
+      "rank_level": 3,
+      "rank_name": "ROOT"
+    }
+  ]
+}
