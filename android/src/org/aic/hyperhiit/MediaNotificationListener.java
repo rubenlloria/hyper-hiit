@@ -29,6 +29,7 @@ public class MediaNotificationListener extends NotificationListenerService {
     private static Handler  mHandler;
     private static Runnable mPositionTask;
     private static MediaSessionManager mSessionManager;
+    private static boolean mNativeWaitLogged = false;
 
     // -------------------------------------------------------------------------
     // Service lifecycle
@@ -83,6 +84,15 @@ public class MediaNotificationListener extends NotificationListenerService {
                         }
                     } else {
                         Log.w(TAG, "No active media sessions found.");
+                    }
+                } catch (UnsatisfiedLinkError e) {
+                    // libhyperhiit.so is not loaded yet. The system can bind this service
+                    // (app start, boot, process restart) before QtActivity loads the Qt
+                    // library, and this is an Error, not an Exception: skip the tick and
+                    // retry on the next one, once the library is available.
+                    if (!mNativeWaitLogged) {
+                        mNativeWaitLogged = true;
+                        Log.w(TAG, "Native library not loaded yet — position sync waiting.");
                     }
                 } catch (SecurityException e) {
                     // Should not happen inside onListenerConnected, but guard anyway
