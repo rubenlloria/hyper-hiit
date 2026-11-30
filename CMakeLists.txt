@@ -1,14 +1,14 @@
 cmake_minimum_required(VERSION 3.16)
 
-# 1. Políticas de Qt 6 para asegurar consistencia en rutas de recursos
+# 1. Qt 6 policies to ensure consistent resource paths
 set(QT_POLICY_QTP0001 NEW)
 set(QT_POLICY_QTP0004 NEW)
 
 project(hyper-hiit VERSION 1.0.0 LANGUAGES CXX)
-set(APP_VERSION_STR "1.0.0-rc2")
+set(APP_VERSION_STR "1.0.0")
 set(QML_COMPILER_EXTENSIONS ON)
 
-# 2. Configuración automática de Qt (Necesario para Q_OBJECT)
+# 2. Qt automatic tooling (required for Q_OBJECT)
 set(CMAKE_AUTOMOC ON)
 set(CMAKE_AUTORCC ON)
 set(CMAKE_AUTOUIC ON)
@@ -16,10 +16,10 @@ set(CMAKE_AUTOUIC ON)
 set(CMAKE_CXX_STANDARD 17)
 set(CMAKE_CXX_STANDARD_REQUIRED ON)
 
-# 3. Buscar paquetes de Qt 6
+# 3. Find Qt 6 packages
 find_package(Qt6 REQUIRED COMPONENTS Core Quick Sql LinguistTools Core5Compat)
 
-# 4. Listar fuentes de C++ (SIN main.cpp)
+# 4. List C++ sources (WITHOUT main.cpp)
 set(PROJECT_SOURCES
     src/AchievementManager.h
     src/AchievementManager.cpp
@@ -42,15 +42,13 @@ set(PROJECT_SOURCES
     src/SystemLog.h
     src/SystemManager.h
     src/SystemManager.cpp
-    src/ThemeManager.h
-    src/ThemeManager.cpp
 )
 
-# 5. Definir el ejecutable base (Solo con main.cpp)
+# 5. Define the base executable (main.cpp only)
 qt_add_executable(hyper-hiit main.cpp)
 
-# 6. Registrar el módulo QML vinculado al ejecutable
-# Definimos el RESOURCE_PREFIX para que coincida con la carga en main.cpp
+# 6. Register the QML module attached to the executable
+# RESOURCE_PREFIX must match the path used to load the module in main.cpp
 qt_add_qml_module(hyper-hiit
     URI org.aic.hyperhiit
     VERSION 1.0
@@ -125,7 +123,6 @@ qt_add_qml_module(hyper-hiit
         ui/assets/fonts/Orbitron-VariableFont_wght.ttf
         ui/assets/fonts/OrbitronMono-Black.ttf
         ui/assets/fonts/lucide.ttf
-        ui/assets/fonts/Orbit-Regular.ttf
         ui/assets/fonts/ShareTechMono-Regular.ttf
         # Documentation
         Documentation/ca/architecture-report.ca.md
@@ -158,10 +155,10 @@ target_include_directories(hyper-hiit PRIVATE
     ${CMAKE_CURRENT_SOURCE_DIR}/src
 )
 
-# 7. Definiciones de compilación
+# 7. Compile definitions
 target_compile_definitions(hyper-hiit PRIVATE APP_VERSION_STR="${APP_VERSION_STR}")
 
-# 8. Enlazar librerías
+# 8. Link libraries
 target_link_libraries(hyper-hiit PRIVATE
     Qt6::Core
     Qt6::Quick
@@ -169,7 +166,7 @@ target_link_libraries(hyper-hiit PRIVATE
     Qt6::Core5Compat
 )
 
-# 9. Propiedades específicas (Android y otros)
+# 9. Platform-specific properties (Android and others)
 set_target_properties(hyper-hiit PROPERTIES
     QT_ANDROID_PACKAGE_NAME "org.aic.hyperhiit"
     QT_ANDROID_PACKAGE_SOURCE_DIR "${CMAKE_CURRENT_SOURCE_DIR}/android"
@@ -177,5 +174,5 @@ set_target_properties(hyper-hiit PROPERTIES
     WIN32_EXECUTABLE TRUE
 )
 
-# 10. Finalizar ejecutable (Genera los metadatos necesarios para QML)
+# 10. Finalize the executable (generates the metadata required by QML)
 qt_finalize_executable(hyper-hiit)
