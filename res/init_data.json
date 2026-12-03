@@ -1141,7 +1141,7 @@
       "protocol_name": "BLAZE",
       "estimated_duration": 564,
       "module_count": 12,
-      "rank": 2,
+      "rank": 1,
       "personal_best": 600,
       "target_directives": [
         "FAT_BURNING"
@@ -1429,7 +1429,7 @@
       "protocol_name": "PULSE",
       "estimated_duration": 670,
       "module_count": 12,
-      "rank": 2,
+      "rank": 3,
       "personal_best": 0,
       "target_directives": [
         "CARDIO_ENHANCEMENT"
@@ -1600,7 +1600,7 @@
       "protocol_name": "TITANIUM",
       "estimated_duration": 1140,
       "module_count": 9,
-      "rank": 2,
+      "rank": 3,
       "personal_best": 0,
       "target_directives": [
         "STRENGTH_MATRIX"
@@ -1792,7 +1792,7 @@
       "protocol_name": "IRON_STORM",
       "estimated_duration": 1080,
       "module_count": 12,
-      "rank": 2,
+      "rank": 3,
       "personal_best": 0,
       "target_directives": [
         "STRENGTH_MATRIX"
@@ -1963,7 +1963,7 @@
       "protocol_name": "ORION",
       "estimated_duration": 1740,
       "module_count": 15,
-      "rank": 2,
+      "rank": 3,
       "personal_best": 0,
       "target_directives": [
         "ENDURANCE_GRID"
@@ -2080,7 +2080,7 @@
       "protocol_name": "ANTARES",
       "estimated_duration": 1845,
       "module_count": 15,
-      "rank": 2,
+      "rank": 1,
       "personal_best": 0,
       "target_directives": [
         "ENDURANCE_GRID"
@@ -2314,7 +2314,7 @@
       "protocol_name": "OPHIUCHUS",
       "estimated_duration": 1200,
       "module_count": 9,
-      "rank": 3,
+      "rank": 2,
       "personal_best": 0,
       "target_directives": [
         "ENDURANCE_GRID"
@@ -3176,7 +3176,7 @@
       "protocol_name": "KAMAE",
       "estimated_duration": 930,
       "module_count": 26,
-      "rank": 1,
+      "rank": 2,
       "personal_best": 0,
       "target_directives": [
         "EQUINOX"
@@ -3571,7 +3571,7 @@
       "protocol_name": "MUSHIN",
       "estimated_duration": 1190,
       "module_count": 27,
-      "rank": 2,
+      "rank": 3,
       "personal_best": 0,
       "target_directives": [
         "EQUINOX"
@@ -4389,7 +4389,7 @@
       "protocol_name": "OVERCLOCK",
       "estimated_duration": 240,
       "module_count": 16,
-      "rank": 1,
+      "rank": 2,
       "personal_best": 0,
       "target_directives": [
         "APEX"
@@ -4637,7 +4637,7 @@
       "protocol_name": "SYN_FLOOD",
       "estimated_duration": 240,
       "module_count": 16,
-      "rank": 2,
+      "rank": 1,
       "personal_best": 0,
       "target_directives": [
         "APEX"
@@ -5009,7 +5009,7 @@
       "protocol_name": "FURNACE",
       "estimated_duration": 922,
       "module_count": 15,
-      "rank": 2,
+      "rank": 3,
       "personal_best": 0,
       "target_directives": [
         "FAT_BURNING"
@@ -5126,7 +5126,7 @@
       "protocol_name": "CINDER",
       "estimated_duration": 1062,
       "module_count": 15,
-      "rank": 1,
+      "rank": 3,
       "personal_best": 0,
       "target_directives": [
         "FAT_BURNING"
@@ -5243,7 +5243,7 @@
       "protocol_name": "CADENCE",
       "estimated_duration": 1164,
       "module_count": 19,
-      "rank": 2,
+      "rank": 3,
       "personal_best": 0,
       "target_directives": [
         "CARDIO_ENHANCEMENT"
@@ -5388,7 +5388,7 @@
       "protocol_name": "IGNITION",
       "estimated_duration": 1128,
       "module_count": 19,
-      "rank": 3,
+      "rank": 2,
       "personal_best": 0,
       "target_directives": [
         "CARDIO_ENHANCEMENT",
@@ -5534,7 +5534,7 @@
       "protocol_name": "BASALT",
       "estimated_duration": 838,
       "module_count": 18,
-      "rank": 3,
+      "rank": 2,
       "personal_best": 0,
       "target_directives": [
         "STRENGTH_MATRIX"
