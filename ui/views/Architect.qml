@@ -257,7 +257,7 @@ ArchitectForm {
                               protocolEditor.directiveList = protocolEditor.currentDirectiveId > 0 ? [protocolEditor.currentDirectiveId] : [];
                               protocolAccordion.activeItemDesc = qsTr("DRAFT: PENDING STRUCTURE");
                               protocolEditor.subsystemModel.clear();
-                              protocolEditor.selectedRank = 0; // Default to NEWBIE (rank 1 -> index 0)
+                              protocolEditor.protocolRank = 0; // Default to NEWBIE (rank 1 -> index 0)
 
                               Constants.hInfo(debugName, "Editor initialized for new protocol draft.");
                           } else if (protocolId > 0) {
