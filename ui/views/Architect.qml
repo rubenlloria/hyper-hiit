@@ -266,7 +266,7 @@ ArchitectForm {
                               // protocolDataModel = dbManager.getProtocolStructure(protocolId, true);
                               protocolEditor.subsystemModel.clear();
                               protocolEditor.protocolName = model.name
-                              protocolEditor.selectedRank = model.rank -1
+                              protocolEditor.protocolRank = model.rank -1
                               for (let i = 0; i < protocolDataModel.length; i++) {
                                   protocolEditor.subsystemModel.append(protocolDataModel[i]);
                               }
