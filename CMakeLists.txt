@@ -4,8 +4,8 @@ cmake_minimum_required(VERSION 3.16)
 set(QT_POLICY_QTP0001 NEW)
 set(QT_POLICY_QTP0004 NEW)
 
-project(hyper-hiit VERSION 1.0.0 LANGUAGES CXX)
-set(APP_VERSION_STR "1.0.0")
+project(hyper-hiit VERSION 1.0.1 LANGUAGES CXX)
+set(APP_VERSION_STR "1.0.1")
 set(QML_COMPILER_EXTENSIONS ON)
 
 # 2. Qt automatic tooling (required for Q_OBJECT)
