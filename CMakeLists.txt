@@ -114,9 +114,10 @@ qt_add_qml_module(hyper-hiit
         res/init_data_it_IT.json
         res/init_data_pt_BR.json
         res/init_data_ru_RU.json
-        gpl3_header.txt
         authors.txt
+        gpl3_header.txt
         LICENSE
+        PRIVACY.md
         README.md
         ui/qmldir
         # assets
